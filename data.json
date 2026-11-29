@@ -1,5 +1,290 @@
 [
   {
+    "id": "2026-11-29-bath_ergo",
+    "stream": "BATH_ERGO",
+    "patent": "KR102994506B1",
+    "title": "진동모터를 구비한 세척노즐",
+    "applicant": "임영균",
+    "published": "2026-07-22",
+    "priority": "2025-12-24",
+    "elements": [
+      {
+        "key": "A",
+        "label": "급수 노즐 몸체",
+        "role": "세정수 공급"
+      },
+      {
+        "key": "B",
+        "label": "좌우 진동 구동부",
+        "role": "지지대 좌우 회동"
+      },
+      {
+        "key": "C",
+        "label": "회동 분사 지지대",
+        "role": "헤드에 진동 전달"
+      },
+      {
+        "key": "D",
+        "label": "일체형 분사 헤드",
+        "role": "진동 세정수 분출"
+      },
+      {
+        "key": "E",
+        "label": "방수 밀폐 부재",
+        "role": "내부 물 유입 차단"
+      },
+      {
+        "key": "F",
+        "label": "상·하부 커버 몸체",
+        "role": "모터 장착부 구성"
+      }
+    ],
+    "cited_total": 3,
+    "found": {
+      "A": 2,
+      "B": 1,
+      "C": 1,
+      "D": 1,
+      "E": 0,
+      "F": 0
+    },
+    "prior_docs": [
+      {
+        "pub": "CN102084070B",
+        "title": "Sanitary washing device provided with drying mechanism",
+        "date": "2013-01-30",
+        "examiner": false,
+        "cited": false,
+        "grades": {
+          "A": 2,
+          "B": 1,
+          "C": 1,
+          "D": 1,
+          "E": 0,
+          "F": 0
+        }
+      },
+      {
+        "pub": "JP2007162463A",
+        "title": "Human body washing device",
+        "date": "2007-06-28",
+        "examiner": false,
+        "cited": false,
+        "grades": {
+          "A": 2,
+          "B": 0,
+          "C": 0,
+          "D": 1,
+          "E": 0,
+          "F": 0
+        }
+      }
+    ],
+    "status": "Active",
+    "family": [
+      "KR"
+    ],
+    "url": "https://patents.google.com/patent/KR102994506B1/ko",
+    "summary": "진동모터를 구비한 세척노즐에 관한 한국 특허입니다. 청구항 1은 급수되는 노즐바디, 하부커버에 장착되어 물분사지지대를 좌우로 연속 회전시키는 진동발생부, 상부커버에 회전 가능하게 장착된 물분사지지대와 그 위에 일체로 형성된 노즐헤드, 노즐 어셈블리 내부로 물이 들어가지 않게 하는 밀폐부를 포함합니다. 상부커버에는 장착홀·입수부 커버·가이드홀이, 하부커버 전방 하단에는 진동발생부 장착부가 마련됩니다.",
+    "reviewed": "2026-11-29"
+  },
+  {
+    "id": "2026-11-29-adl_assist",
+    "stream": "ADL_ASSIST",
+    "patent": "US12734086B2",
+    "title": "Electric nursing bed with rotating and boosting functions",
+    "applicant": "TFC Technology Co., Ltd.",
+    "published": "2026-09-15",
+    "priority": "2025-11-07",
+    "elements": [
+      {
+        "key": "A",
+        "label": "네 분절 매트리스대",
+        "role": "등·엉덩·다리 순차 힌지"
+      },
+      {
+        "key": "B",
+        "label": "회전 구동 장착틀",
+        "role": "침상 위에서 수평 회전"
+      },
+      {
+        "key": "C",
+        "label": "미끄럼 방지틀",
+        "role": "다리부에서 상하 회동"
+      },
+      {
+        "key": "D",
+        "label": "제한틀 관통 연결부",
+        "role": "등판 회동 안내"
+      },
+      {
+        "key": "E",
+        "label": "2단 신장 구동로드",
+        "role": "등 세움 후 앞기울임"
+      },
+      {
+        "key": "F",
+        "label": "다리판 하강 로드",
+        "role": "스윙암·휠 동시 작동"
+      },
+      {
+        "key": "G",
+        "label": "엉덩판 고정 회전봉",
+        "role": "장착틀에 힌지"
+      }
+    ],
+    "cited_total": 8,
+    "found": {
+      "A": 2,
+      "B": 1,
+      "C": 0,
+      "D": 0,
+      "E": 1,
+      "F": 1,
+      "G": 0
+    },
+    "prior_docs": [
+      {
+        "pub": "CN104688460B",
+        "title": "A kind of nursing bed",
+        "date": "2017-03-01",
+        "examiner": false,
+        "cited": false,
+        "grades": {
+          "A": 2,
+          "B": 0,
+          "C": 0,
+          "D": 0,
+          "E": 1,
+          "F": 1,
+          "G": 0
+        }
+      },
+      {
+        "pub": "US10940066B1",
+        "title": "Bed with pivotable bed surface",
+        "date": "2021-03-09",
+        "examiner": false,
+        "cited": false,
+        "grades": {
+          "A": 2,
+          "B": 1,
+          "C": 0,
+          "D": 0,
+          "E": 1,
+          "F": 0,
+          "G": 0
+        }
+      }
+    ],
+    "status": "Active",
+    "family": [
+      "CN",
+      "JP",
+      "US"
+    ],
+    "url": "https://patents.google.com/patent/US12734086B2/en",
+    "summary": "회전 기능과 기립 보조(boosting) 기능을 갖춘 전동 간호 침대에 관한 미국 특허입니다. 청구항 1은 순차 힌지 결합된 등·엉덩이·위다리·아래다리 프레임의 매트리스대, 이를 받치며 회전 구동부로 침대 프레임에 장착되는 장착 프레임, 미끄럼 방지 프레임을 포함합니다. 제1 선형 푸시로드는 1단 신장 때 등판을 세우고 2단 신장 때 엉덩이·위다리 프레임을 앞으로 기울이며, 제2 선형 푸시로드는 스윙암을 통해 아래다리 프레임 끝을 내리면서 미끄럼 방지 프레임 끝을 들어 올립니다.",
+    "reviewed": "2026-11-29"
+  },
+  {
+    "id": "2026-11-29-mobility",
+    "stream": "MOBILITY",
+    "patent": "KR102972522B1",
+    "title": "의료용 지능형 웨어러블 플랫폼",
+    "applicant": "조규만",
+    "published": "2026-06-02",
+    "priority": "2025-12-16",
+    "elements": [
+      {
+        "key": "A",
+        "label": "착용 본체·통합 허브",
+        "role": "전원·데이터 통합 제어"
+      },
+      {
+        "key": "B",
+        "label": "상체 하중 분산틀",
+        "role": "허벅지 틀로 하중 전달"
+      },
+      {
+        "key": "C",
+        "label": "냉난방 장치",
+        "role": "체온 따라 냉각·가열"
+      },
+      {
+        "key": "D",
+        "label": "방사선 차폐층",
+        "role": "본체·틀에 삽입"
+      },
+      {
+        "key": "E",
+        "label": "선택식 자세 잠금",
+        "role": "각도 고정·해제"
+      },
+      {
+        "key": "F",
+        "label": "외발 의자 모듈",
+        "role": "하중을 지면에 분산"
+      },
+      {
+        "key": "G",
+        "label": "팔 지지 모듈",
+        "role": "작업 중 팔 받침"
+      }
+    ],
+    "cited_total": 5,
+    "found": {
+      "A": 2,
+      "B": 1,
+      "C": 0,
+      "D": 0,
+      "E": 1,
+      "F": 0,
+      "G": 2
+    },
+    "prior_docs": [
+      {
+        "pub": "CN112004511A",
+        "title": "Wearables for musculoskeletal injury prevention and performance enhancement",
+        "date": "2020-11-27",
+        "examiner": false,
+        "cited": false,
+        "grades": {
+          "A": 2,
+          "B": 1,
+          "C": 0,
+          "D": 0,
+          "E": 1,
+          "F": 0,
+          "G": 1
+        }
+      },
+      {
+        "pub": "CN110815171B",
+        "title": "Exoskeleton and method for providing assistance torque to a wearer's arm",
+        "date": "2023-03-21",
+        "examiner": false,
+        "cited": false,
+        "grades": {
+          "A": 1,
+          "B": 1,
+          "C": 0,
+          "D": 0,
+          "E": 0,
+          "F": 0,
+          "G": 2
+        }
+      }
+    ],
+    "status": "Active",
+    "family": [
+      "KR"
+    ],
+    "url": "https://patents.google.com/patent/KR102972522B1/ko",
+    "summary": "의료 환경에서 착용하는 지능형 웨어러블 플랫폼에 관한 한국 특허입니다. 청구항 1은 착용 본체와 전원·데이터 통합 허브, 상체 하중을 허벅지 착용 프레임을 거쳐 하지로 분산하는 프레임, 냉난방 장치, 방사선 차폐층, 선택적으로 고정·해제하는 능동형 자세 잠금 시스템을 포함합니다. 여기에 하중을 지면으로 분산하는 외발 의자형 모듈과 팔 지지형 작업보조 모듈이 함께 청구되어 있습니다.",
+    "reviewed": "2026-11-29"
+  },
+  {
     "id": "2026-11-28-kinetics",
     "stream": "KINETICS",
     "patent": "KR103021992B1",
