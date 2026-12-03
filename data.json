@@ -1,5 +1,361 @@
 [
   {
+    "id": "2026-12-03-adl_assist",
+    "stream": "ADL_ASSIST",
+    "patent": "US12629305B2",
+    "title": "Transfer boards",
+    "applicant": "Christine Clarke",
+    "published": "2026-05-19",
+    "priority": "2020-11-11",
+    "elements": [
+      {
+        "key": "A",
+        "label": "길쭉한 본체 보드",
+        "role": "이송 경로"
+      },
+      {
+        "key": "B",
+        "label": "본체 위 미끄럼 시트",
+        "role": "사람 지지·이동"
+      },
+      {
+        "key": "C",
+        "label": "시트 측부와 본체 측부 맞물림",
+        "role": "시트 이탈 방지"
+      },
+      {
+        "key": "D",
+        "label": "맞물리는 리브·홈",
+        "role": "결합 형상"
+      },
+      {
+        "key": "E",
+        "label": "시트 하면 롤러",
+        "role": "미끄럼 이동"
+      },
+      {
+        "key": "F",
+        "label": "면 사이 길이방향 이송",
+        "role": "이승 방법"
+      }
+    ],
+    "cited_total": 67,
+    "found": {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "D": 1,
+      "E": 0,
+      "F": 1
+    },
+    "prior_docs": [
+      {
+        "pub": "US2624053A",
+        "title": "Bath seat lifting appliance",
+        "date": "1953-01-06",
+        "examiner": true,
+        "cited": true,
+        "grades": {
+          "A": 0,
+          "B": 1,
+          "C": 1,
+          "D": 1,
+          "E": 0,
+          "F": 1
+        }
+      },
+      {
+        "pub": "US8166987B2",
+        "title": "Systems and methods for assisting a seated person to a standing position",
+        "date": "2012-05-01",
+        "examiner": false,
+        "cited": false,
+        "grades": {
+          "A": 1,
+          "B": 0,
+          "C": 0,
+          "D": 0,
+          "E": 0,
+          "F": 0
+        }
+      }
+    ],
+    "status": "Active",
+    "family": [
+      "AU",
+      "CA",
+      "DK",
+      "EP",
+      "GB",
+      "JP",
+      "KR",
+      "US",
+      "WO"
+    ],
+    "url": "https://patents.google.com/patent/US12629305B2/en",
+    "summary": "환자를 한 면에서 다른 면으로 옮길 때 쓰는 이승 보드(transfer board)에 관한 미국 특허입니다. 청구항 1은 길쭉한 본체 위에 미끄러져 움직이는 시트를 둔 이승 보드로 사람을 길이 방향으로 옮기는 방법으로, 시트의 양 측부가 맞물리는 리브와 홈으로 본체 측부에 걸려 이탈하지 않고 시트 아래의 롤러로 본체 위를 이동하는 구성입니다.",
+    "reviewed": "2026-12-03"
+  },
+  {
+    "id": "2026-12-03-kinetics",
+    "stream": "KINETICS",
+    "patent": "US12691331B1",
+    "title": "Hand grip strengthener and injection molding manufacturing method thereof",
+    "applicant": "Yuansheng Wang",
+    "published": "2026-07-28",
+    "priority": "2025-11-13",
+    "elements": [
+      {
+        "key": "A",
+        "label": "사출 성형 두 손잡이 본체",
+        "role": "파지 부재"
+      },
+      {
+        "key": "B",
+        "label": "서로 움직이게 연결된 손잡이",
+        "role": "상대 운동"
+      },
+      {
+        "key": "C",
+        "label": "저항력 조절 조립체",
+        "role": "강도 조절"
+      },
+      {
+        "key": "D",
+        "label": "휜 스프링 장착부와 경사 스프링",
+        "role": "저항 발생"
+      },
+      {
+        "key": "E",
+        "label": "손잡이에 오버몰딩된 그립층",
+        "role": "파지면"
+      },
+      {
+        "key": "F",
+        "label": "그립층이 덮는 오목 홈",
+        "role": "결합 강화"
+      }
+    ],
+    "cited_total": 52,
+    "found": {
+      "A": 1,
+      "B": 0,
+      "C": 1,
+      "D": 0,
+      "E": 1,
+      "F": 0
+    },
+    "prior_docs": [
+      {
+        "pub": "US9694236B2",
+        "title": "Stability and strength training device",
+        "date": "2017-07-04",
+        "examiner": false,
+        "cited": false,
+        "grades": {
+          "A": 1,
+          "B": 0,
+          "C": 0,
+          "D": 0,
+          "E": 1,
+          "F": 0
+        }
+      },
+      {
+        "pub": "US12214242B2",
+        "title": "Kinetic workout station",
+        "date": "2025-02-04",
+        "examiner": false,
+        "cited": false,
+        "grades": {
+          "A": 0,
+          "B": 0,
+          "C": 1,
+          "D": 0,
+          "E": 0,
+          "F": 0
+        }
+      }
+    ],
+    "status": "Active",
+    "family": [
+      "US"
+    ],
+    "url": "https://patents.google.com/patent/US12691331B1/en",
+    "summary": "사출 성형한 두 손잡이와 스프링 저항으로 손 쥐는 힘을 기르는 악력기에 관한 미국 특허입니다. 청구항 1은 서로 움직이게 연결된 제1·제2 손잡이 본체, 제1 손잡이의 휜 스프링 장착부와 제2 손잡이 받침부 사이에 비스듬히 놓인 스프링으로 저항을 만드는 강도 조절 조립체, 각 손잡이에 오버몰딩된 그립층으로 이루어지며, 제1 그립층은 손잡이 뒷면의 오목 홈을 덮도록 일체로 성형됩니다.",
+    "reviewed": "2026-12-03"
+  },
+  {
+    "id": "2026-12-03-rehab",
+    "stream": "REHAB",
+    "patent": "US12751884B1",
+    "title": "Smart stretching apparatus",
+    "applicant": "Ronny Jansen",
+    "published": "2026-10-06",
+    "priority": "2025-12-11",
+    "elements": [
+      {
+        "key": "A",
+        "label": "좌석·평평한 등받이 본체",
+        "role": "사용자 지지"
+      },
+      {
+        "key": "B",
+        "label": "등받이 좌우 손잡이",
+        "role": "상체 고정"
+      },
+      {
+        "key": "C",
+        "label": "탈착식 레버 암·손잡이·수직 레일",
+        "role": "당기기 부재"
+      },
+      {
+        "key": "D",
+        "label": "레버 하향 힘 센서·마이크로컨트롤러",
+        "role": "부하 측정"
+      },
+      {
+        "key": "E",
+        "label": "좌석 앞 모터 힌지·각도 센서",
+        "role": "구동·각도 측정"
+      },
+      {
+        "key": "F",
+        "label": "모바일 앱 통신·제어",
+        "role": "원격 제어"
+      }
+    ],
+    "cited_total": 28,
+    "found": {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "D": 1,
+      "E": 1,
+      "F": 0
+    },
+    "prior_docs": [
+      {
+        "pub": "CN112996573A",
+        "title": "Rehabilitation device providing exercise training and method of use",
+        "date": "2021-06-18",
+        "examiner": false,
+        "cited": false,
+        "grades": {
+          "A": 0,
+          "B": 1,
+          "C": 1,
+          "D": 1,
+          "E": 1,
+          "F": 0
+        }
+      },
+      {
+        "pub": "US20250099805A1",
+        "title": "Concave angulated positioning device",
+        "date": "2025-03-27",
+        "examiner": false,
+        "cited": false,
+        "grades": {
+          "A": 1,
+          "B": 0,
+          "C": 0,
+          "D": 0,
+          "E": 1,
+          "F": 0
+        }
+      }
+    ],
+    "status": "Active",
+    "family": [
+      "US"
+    ],
+    "url": "https://patents.google.com/patent/US12751884B1/en",
+    "summary": "좌석에 앉아 레버를 당기며 스트레칭하고 그 힘과 각도를 측정하는 스마트 스트레칭 장치에 관한 미국 특허입니다. 청구항 1은 뒷면이 평평한 좌석·등받이와 등받이 좌우 손잡이, 좌석 앞 모서리의 모터 힌지에서 뻗은 탈착식 레버 암(수직 가이드 레일의 손잡이, 하향 힘 센서, 마이크로컨트롤러, 전원 연결부)으로 이루어집니다. 모터 힌지에는 레버 각도 센서와 손잡이에 가해지는 힘을 재는 스트레인 게이지가 있고, 모바일 앱이 모터 힌지와 통신해 제어합니다.",
+    "reviewed": "2026-12-03"
+  },
+  {
+    "id": "2026-12-03-mobility",
+    "stream": "MOBILITY",
+    "patent": "KR103000389B1",
+    "title": "시각장애인용 부착형 점자 유도모듈 및 이를 이용한 점자 존 형성 방법",
+    "applicant": "(주)로터스지이오",
+    "published": "2026-08-06",
+    "priority": "2025-12-04",
+    "elements": [
+      {
+        "key": "A",
+        "label": "돌출 촉지부 점자돌기",
+        "role": "촉각 유도"
+      },
+      {
+        "key": "B",
+        "label": "돌기 바닥 접착면",
+        "role": "부착"
+      },
+      {
+        "key": "C",
+        "label": "돌기 간격 고정틀",
+        "role": "배열·연결"
+      },
+      {
+        "key": "D",
+        "label": "초속경 접착제",
+        "role": "바닥 고정"
+      },
+      {
+        "key": "E",
+        "label": "접착면 락킹홈과 접착제 경화 결합",
+        "role": "기계적 고정"
+      }
+    ],
+    "cited_total": 12,
+    "found": {
+      "A": 2,
+      "B": 1,
+      "C": 1,
+      "D": 0,
+      "E": 0
+    },
+    "prior_docs": [
+      {
+        "pub": "KR101825169B1",
+        "title": "Raised letters block for blind person",
+        "date": "2018-03-14",
+        "examiner": false,
+        "cited": false,
+        "grades": {
+          "A": 2,
+          "B": 1,
+          "C": 1,
+          "D": 0,
+          "E": 0
+        }
+      },
+      {
+        "pub": "KR20000072594A",
+        "title": "Metal braille tile",
+        "date": "2000-12-05",
+        "examiner": true,
+        "cited": true,
+        "grades": {
+          "A": 2,
+          "B": 1,
+          "C": 0,
+          "D": 0,
+          "E": 0
+        }
+      }
+    ],
+    "status": "Active",
+    "family": [
+      "KR"
+    ],
+    "url": "https://patents.google.com/patent/KR103000389B1/ko",
+    "summary": "시각장애인 보행 유도를 위해 바닥에 붙이는 점자 유도모듈에 관한 한국 특허입니다. 청구항 1은 윗면에 촉지부가 돌출되고 바닥에 접착면이 있는 점자돌기, 점자돌기를 일정 간격으로 배열해 서로 잇는 간격고정틀, 접착면을 바닥에 고정하는 초속경 접착제로 이루어지며, 접착면의 락킹홈 안으로 접착제가 들어가 굳어 기계적으로 고정되는 것이 특징입니다.",
+    "reviewed": "2026-12-03"
+  },
+  {
     "id": "2026-11-30-bath_ergo",
     "stream": "BATH_ERGO",
     "patent": "US12740671B2",
