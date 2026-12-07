@@ -1,5 +1,102 @@
 [
   {
+    "id": "2026-12-07-bath_ergo",
+    "stream": "BATH_ERGO",
+    "patent": "KR102861458B1",
+    "title": "커버가 구비된 양변기",
+    "applicant": "(주)예림컴퍼니",
+    "published": "2025-09-18",
+    "priority": "2025-06-12",
+    "elements": [
+      {
+        "key": "A",
+        "label": "바퀴 달린 몸체",
+        "role": "변기 감싸고 이동"
+      },
+      {
+        "key": "B",
+        "label": "경사 가이드 프레임",
+        "role": "측벽 안쪽 고정"
+      },
+      {
+        "key": "C",
+        "label": "가이드 베어링·롤러",
+        "role": "지지대 이동 안내"
+      },
+      {
+        "key": "D",
+        "label": "시트 들어올림 지지대",
+        "role": "시트 승강"
+      },
+      {
+        "key": "E",
+        "label": "신축 리프트",
+        "role": "지지대 상승 구동"
+      },
+      {
+        "key": "F",
+        "label": "구동 제어기",
+        "role": "리프트 제어"
+      },
+      {
+        "key": "G",
+        "label": "양측 손잡이",
+        "role": "이동·착석 파지"
+      }
+    ],
+    "cited_total": 2,
+    "found": {
+      "A": 1,
+      "B": 0,
+      "C": 1,
+      "D": 1,
+      "E": 2,
+      "F": 1,
+      "G": 0
+    },
+    "prior_docs": [
+      {
+        "pub": "CN110101330B",
+        "title": "A toilet assisting device with a lifting device",
+        "date": "2023-12-12",
+        "examiner": false,
+        "cited": false,
+        "grades": {
+          "A": 1,
+          "B": 0,
+          "C": 0,
+          "D": 1,
+          "E": 2,
+          "F": 1,
+          "G": 0
+        }
+      },
+      {
+        "pub": "US11571094B2",
+        "title": "Foot ledge structure for toilet",
+        "date": "2023-02-07",
+        "examiner": false,
+        "cited": false,
+        "grades": {
+          "A": 0,
+          "B": 0,
+          "C": 1,
+          "D": 0,
+          "E": 1,
+          "F": 0,
+          "G": 0
+        }
+      }
+    ],
+    "status": "Active",
+    "family": [
+      "KR"
+    ],
+    "url": "https://patents.google.com/patent/KR102861458B1/ko",
+    "summary": "KR102861458B1((주)예림컴퍼니, 공보일 2025-09-18, 권리 상태 Active)은 고령자·장애인·보행 약자가 실내 어디서나 스스로 용변을 볼 수 있도록 만든, 커버가 구비된 이동식 양변기 장치에 관한 특허다. 청구항 1은 양변기 양옆을 덮는 두 벽체와 그 아래 캐스터로 이루어진 몸체부, 벽체 안쪽에 경사지게 고정된 두 가이드 프레임과 가이드 베어링·가이드 롤러를 따라 커버 지지대를 밀어 올리는 신축 리프트와 이를 제어하는 콘트롤러, 커버 지지대에 얹혀 높이가 조절되는 시트부, 시트부 양옆의 손잡이부를 구성으로 한다.",
+    "reviewed": "2026-12-08"
+  },
+  {
     "id": "2026-12-03-adl_assist",
     "stream": "ADL_ASSIST",
     "patent": "US12629305B2",
