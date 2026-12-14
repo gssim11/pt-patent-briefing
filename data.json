@@ -1,5 +1,207 @@
 [
   {
+    "id": "2026-12-12-rehab",
+    "stream": "REHAB",
+    "patent": "US12797277B2",
+    "title": "Electric spine back rack orthopedic apparatus for alleviating back pain and decompressing facet joints and spine vertebras",
+    "applicant": "Bohdan Miroslaw Luklinski",
+    "published": "2026-11-17",
+    "priority": "2022-08-25",
+    "elements": [
+      {
+        "key": "A",
+        "label": "복수 모듈과 판",
+        "role": "척추 방향 배열"
+      },
+      {
+        "key": "B",
+        "label": "스핀들",
+        "role": "판 앞면 고정"
+      },
+      {
+        "key": "C",
+        "label": "쌍을 이룬 돌기",
+        "role": "압력 가함"
+      },
+      {
+        "key": "D",
+        "label": "브래킷·암·하우징 구동 모듈",
+        "role": "판 뒷면"
+      },
+      {
+        "key": "E",
+        "label": "기어모터·액추에이터·축",
+        "role": "하우징 내장"
+      },
+      {
+        "key": "F",
+        "label": "전원·누름 버튼",
+        "role": "작동"
+      },
+      {
+        "key": "G",
+        "label": "내장 제어기",
+        "role": "모듈 제어"
+      }
+    ],
+    "cited_total": 26,
+    "found": {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "D": 0,
+      "E": 1,
+      "F": 2,
+      "G": 1
+    },
+    "prior_docs": [
+      {
+        "pub": "US7311681B1",
+        "title": "Motor vehicle massage seat",
+        "date": "2007-12-25",
+        "examiner": true,
+        "cited": true,
+        "grades": {
+          "A": 1,
+          "B": 1,
+          "C": 1,
+          "D": 0,
+          "E": 0,
+          "F": 2,
+          "G": 1
+        }
+      },
+      {
+        "pub": "US20040158176A1",
+        "title": "Hot acupressure and massage machine",
+        "date": "2004-08-12",
+        "examiner": true,
+        "cited": true,
+        "grades": {
+          "A": 1,
+          "B": 0,
+          "C": 1,
+          "D": 0,
+          "E": 1,
+          "F": 1,
+          "G": 1
+        }
+      }
+    ],
+    "status": "Active",
+    "family": [
+      "US"
+    ],
+    "url": "https://patents.google.com/patent/US12797277B2/en",
+    "summary": "US12797277B2(Bohdan Miroslaw Luklinski, 공보일 2026-11-17, 권리 상태 Active)는 의자 등받이에 넣거나 덧붙일 수 있는 전동식 척추 압박 장치에 관한 미국 특허다. 청구항 1은 여러 모듈로 이루어지며, 각 모듈은 판과 판 앞면에 고정된 스핀들, 스핀들마다 한 쌍씩 달려 압력을 가하는 돌기를 갖는다. 판 뒷면에는 브래킷과 암으로 연결된 하우징이 있고 그 안에 기어모터·액추에이터·축이 들어가며, 전원과 누름 버튼, 내장 제어기가 함께 구성된다.",
+    "reviewed": "2026-12-14"
+  },
+  {
+    "id": "2026-12-11-rehab",
+    "stream": "REHAB",
+    "patent": "KR103009394B1",
+    "title": "다중 나선 회전형 파동 모듈을 구비한 파동 마사지 장치",
+    "applicant": "조은희",
+    "published": "2026-08-24",
+    "priority": "2026-03-17",
+    "elements": [
+      {
+        "key": "A",
+        "label": "양축 전기모터",
+        "role": "본체 내 동시 회전"
+      },
+      {
+        "key": "B",
+        "label": "원판형 자석판",
+        "role": "본체 양측 자기장"
+      },
+      {
+        "key": "C",
+        "label": "상반 방향 편심 진동자",
+        "role": "나선 회전 파동"
+      },
+      {
+        "key": "D",
+        "label": "네 파동 모듈 발판",
+        "role": "좌우·전후 배치"
+      },
+      {
+        "key": "E",
+        "label": "탄성 고정 박스체",
+        "role": "모듈 수용"
+      },
+      {
+        "key": "F",
+        "label": "모듈별 승강 장치",
+        "role": "전동 실린더·공압 튜브"
+      },
+      {
+        "key": "G",
+        "label": "지압구 미끄럼 방지 커버",
+        "role": "모듈 상부"
+      },
+      {
+        "key": "H",
+        "label": "사용자 정보 기반 제어",
+        "role": "진동·온열 조절"
+      }
+    ],
+    "cited_total": 4,
+    "found": {
+      "A": 2,
+      "B": 0,
+      "C": 2,
+      "D": 1,
+      "E": 1,
+      "F": 0,
+      "G": 0,
+      "H": 1
+    },
+    "prior_docs": [
+      {
+        "pub": "US12097163B2",
+        "title": "Vibration producing device with sleep cycle function and transducer",
+        "date": "2024-09-24",
+        "examiner": false,
+        "cited": false,
+        "grades": {
+          "A": 2,
+          "B": 0,
+          "C": 2,
+          "D": 1,
+          "E": 0,
+          "F": 0,
+          "G": 0,
+          "H": 1
+        }
+      },
+      {
+        "pub": "US9393171B2",
+        "title": "Vibrating footboard",
+        "date": "2016-07-19",
+        "examiner": false,
+        "cited": false,
+        "grades": {
+          "A": 1,
+          "B": 0,
+          "C": 1,
+          "D": 1,
+          "E": 1,
+          "F": 0,
+          "G": 0,
+          "H": 1
+        }
+      }
+    ],
+    "status": "Active",
+    "family": [
+      "KR"
+    ],
+    "url": "https://patents.google.com/patent/KR103009394B1/ko",
+    "summary": "KR103009394B1(조은희, 공보일 2026-08-24, 권리 상태 Active)은 두 발로 올라서는 발판에 네 개의 진동 모듈을 넣은 파동 마사지 장치에 관한 특허다. 청구항 1의 각 모듈은 축이 양쪽으로 나온 전기모터를 원통형 본체에 고정하고, 본체 양측에 원판형 자석판을, 양쪽 축에는 서로 반대 방향을 향한 두 진동자를 단 구조다. 모듈은 왼발과 오른발 자리의 앞뒤에 하나씩 놓이고, 발판의 박스체 안에서 모듈마다 전동 실린더나 공압 튜브가 위아래로 움직이며, 제어패널이 전원과 진동 세기·방향을 조정하고 사용자의 성별·연령·체중 정보를 반영해 작동 조건을 정한다.",
+    "reviewed": "2026-12-14"
+  },
+  {
     "id": "2026-12-07-bath_ergo",
     "stream": "BATH_ERGO",
     "patent": "KR102861458B1",
