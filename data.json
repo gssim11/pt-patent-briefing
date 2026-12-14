@@ -1,5 +1,110 @@
 [
   {
+    "id": "2026-12-14-kinetics",
+    "stream": "KINETICS",
+    "patent": "KR103053205B1",
+    "title": "개선된 필라테스 리포머 운동기구",
+    "applicant": "강인태",
+    "published": "2026-11-25",
+    "priority": "2026-09-05",
+    "elements": [
+      {
+        "key": "A",
+        "label": "쿠션 본체부",
+        "role": "앉거나 누운 몸 지지"
+      },
+      {
+        "key": "B",
+        "label": "각도조절 롤러·케이블",
+        "role": "가이드에 회동 설치"
+      },
+      {
+        "key": "C",
+        "label": "착탈식 머리받침",
+        "role": "본체 절개부에 끼움"
+      },
+      {
+        "key": "D",
+        "label": "발·상체 받침과 손잡이",
+        "role": "양발 또는 등 거치"
+      },
+      {
+        "key": "E",
+        "label": "착탈식 등받침",
+        "role": "받침 몸체에 결합"
+      },
+      {
+        "key": "F",
+        "label": "신축 이중 파이프",
+        "role": "두 받침 사이 길이 가변"
+      },
+      {
+        "key": "G",
+        "label": "튜빙밴드 걸이 브라켓",
+        "role": "본체와 받침 사이 탄성 저항"
+      },
+      {
+        "key": "H",
+        "label": "바퀴·논슬립 선택 장착",
+        "role": "밑면 모서리 설치"
+      }
+    ],
+    "cited_total": 6,
+    "found": {
+      "A": 2,
+      "B": 1,
+      "C": 2,
+      "D": 1,
+      "E": 0,
+      "F": 2,
+      "G": 2,
+      "H": 2
+    },
+    "prior_docs": [
+      {
+        "pub": "KR102975969B1",
+        "title": "Multipurpose exercise device capable of two-way",
+        "date": "2026-06-11",
+        "examiner": false,
+        "cited": true,
+        "grades": {
+          "A": 2,
+          "B": 0,
+          "C": 2,
+          "D": 1,
+          "E": 0,
+          "F": 2,
+          "G": 2,
+          "H": 2
+        }
+      },
+      {
+        "pub": "US8641585B2",
+        "title": "Exercise machine",
+        "date": "2014-02-04",
+        "examiner": false,
+        "cited": false,
+        "grades": {
+          "A": 1,
+          "B": 1,
+          "C": 0,
+          "D": 1,
+          "E": 0,
+          "F": 0,
+          "G": 1,
+          "H": 0
+        }
+      }
+    ],
+    "status": "Active",
+    "family": [
+      "KR"
+    ],
+    "url": "https://patents.google.com/patent/KR103053205B1/ko",
+    "summary": "KR103053205B1(강인태, 공보일 2026-11-25, 권리 상태 Active)은 가정에서도 쓸 수 있도록 크기를 줄인 필라테스 리포머 운동기구에 관한 특허다. 청구항 1은 쿠션을 얹은 본체부와 발 또는 등을 받치는 발및상체받침부를 길이가 변하는 이중 파이프와 여러 개의 튜빙밴드로 잇고, 본체 밑면의 가이더에 설치 각도를 조절할 수 있는 롤러·케이블 부재를 두는 구조다. 여기에 착탈식 머리받침부와 등받침부재, 손잡이, 파이프를 고정하는 브라켓과 덮개, 밑면 모서리에 골라 다는 바퀴 또는 논슬립 유닛이 함께 구성된다.",
+    "reviewed": "2026-12-14"
+  },
+  {
     "id": "2026-12-12-rehab",
     "stream": "REHAB",
     "patent": "US12797277B2",
