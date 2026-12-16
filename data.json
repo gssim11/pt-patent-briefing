@@ -1,5 +1,175 @@
 [
   {
+    "id": "2026-12-16-mobility",
+    "stream": "MOBILITY",
+    "patent": "US12797228B2",
+    "title": "Angular digital orthosis for loss of distal joint extension",
+    "applicant": "Greg Watchmaker",
+    "published": "2026-11-17",
+    "priority": "2023-08-11",
+    "elements": [
+      {
+        "key": "A",
+        "label": "중절골 고정 근위 강성부",
+        "role": "중절골 배측 고정"
+      },
+      {
+        "key": "B",
+        "label": "중절골 절반 넘는 길이",
+        "role": "길이 한정"
+      },
+      {
+        "key": "C",
+        "label": "단일 복측 각도 원위 연장부",
+        "role": "관절에서 경사각 형성"
+      },
+      {
+        "key": "D",
+        "label": "얇은 유연 소재 슬링",
+        "role": "원위절골 받침"
+      },
+      {
+        "key": "E",
+        "label": "DIP 과신전력",
+        "role": "원위지관절 신전 유도"
+      },
+      {
+        "key": "F",
+        "label": "근위지관절 비구속",
+        "role": "PIP 움직임 유지"
+      }
+    ],
+    "cited_total": 40,
+    "found": {
+      "A": 1,
+      "B": 0,
+      "C": 1,
+      "D": 1,
+      "E": 2,
+      "F": 2
+    },
+    "prior_docs": [
+      {
+        "pub": "US4441489A",
+        "title": "Orthopaedic splints",
+        "date": "1984-04-10",
+        "examiner": true,
+        "cited": true,
+        "grades": {
+          "A": 1,
+          "B": 0,
+          "C": 1,
+          "D": 1,
+          "E": 2,
+          "F": 2
+        }
+      },
+      {
+        "pub": "WO2021246962A1",
+        "title": "Finger splint",
+        "date": "2021-12-09",
+        "examiner": true,
+        "cited": true,
+        "grades": {
+          "A": 1,
+          "B": 0,
+          "C": 0,
+          "D": 1,
+          "E": 2,
+          "F": 0
+        }
+      }
+    ],
+    "status": "Active",
+    "family": [
+      "US"
+    ],
+    "url": "https://patents.google.com/patent/US12797228B2/en",
+    "summary": "US12797228B2(Greg Watchmaker, 공보일 2026-11-17, 권리 상태 Active)는 손가락 끝마디 관절(원위지관절)을 펴는 힘을 잃은 경우에 쓰는 각진 손가락 보조기에 관한 미국 특허다. 청구항 1은 중간마디뼈에 고정되어 그 길이의 절반을 넘게 걸치는 근위 강성부, 근위 강성부에서 꼭짓점이 손바닥 쪽을 향하도록 꺾여 관절에서 경사각을 이루는 단일 원위 연장부, 그 연장부에 고정되는 얇은 유연 소재로 이루어진다. 장착하면 원위지관절에 과신전력이 생기면서도 중간 관절은 구속하지 않도록 구성된다.",
+    "reviewed": "2026-12-17"
+  },
+  {
+    "id": "2026-12-16-rehab",
+    "stream": "REHAB",
+    "patent": "KR103042075B1",
+    "title": "개인 맞춤형 부목 제조장치",
+    "applicant": "고미은",
+    "published": "2026-11-03",
+    "priority": "2025-12-23",
+    "elements": [
+      {
+        "key": "A",
+        "label": "원판형 열가소성 부목소재",
+        "role": "성형 대상"
+      },
+      {
+        "key": "B",
+        "label": "가열 거치부",
+        "role": "자중 굴곡 온도 조성"
+      },
+      {
+        "key": "C",
+        "label": "다수 에어실린더 승강",
+        "role": "소재 위치 상승·하강"
+      },
+      {
+        "key": "D",
+        "label": "구형 성형 가이드",
+        "role": "굴곡 형상 부여"
+      },
+      {
+        "key": "E",
+        "label": "성형제어부",
+        "role": "온도·승강 제어"
+      }
+    ],
+    "cited_total": 10,
+    "found": {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "D": 0,
+      "E": 1
+    },
+    "prior_docs": [
+      {
+        "pub": "US3879166A",
+        "title": "Apparatus for heating molding materials",
+        "date": "1975-04-22",
+        "examiner": false,
+        "cited": false,
+        "grades": {
+          "A": 1,
+          "B": 1,
+          "C": 0,
+          "D": 0,
+          "E": 1
+        }
+      },
+      {
+        "pub": "CN104841766A",
+        "title": "Composite thermoforming mould of titanium alloy part and thermoforming method applying mould",
+        "date": "2015-08-19",
+        "examiner": true,
+        "cited": true,
+        "grades": {
+          "A": 0,
+          "B": 1,
+          "C": 1,
+          "D": 0,
+          "E": 0
+        }
+      }
+    ],
+    "status": "Active",
+    "family": [
+      "KR"
+    ],
+    "url": "https://patents.google.com/patent/KR103042075B1/ko",
+    "summary": "KR103042075B1(고미은, 공보일 2026-11-03, 권리 상태 Active)은 개인에게 맞춘 부목을 만드는 제조장치에 관한 특허다. 청구항 1은 열가소성플라스틱 원판형 부목소재를 간격을 두고 올려놓고 소재가 자중으로 휘어 성형될 온도 환경을 만드는 성형대상물 거치부, 그 안에 여럿 배치되어 에어실린더로 오르내리며 윗끝의 성형 가이드 구체로 소재 위치를 바꾸는 승강구동부, 운용자 입력에 따라 온도와 승강 동작을 제어하는 성형제어부로 이루어진다. 종속항은 안착홈을 사각 배열로 둔 박스형 본체, 내부 유해가스 정화부, 외경과 곡면이 서로 다른 탈착식 성형 구체를 더한다.",
+    "reviewed": "2026-12-17"
+  },
+  {
     "id": "2026-12-14-kinetics",
     "stream": "KINETICS",
     "patent": "KR103053205B1",
