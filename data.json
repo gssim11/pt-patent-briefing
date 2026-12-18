@@ -1,5 +1,102 @@
 [
   {
+    "id": "2026-12-18-ergonomics",
+    "stream": "ERGONOMICS",
+    "patent": "US12797275B2",
+    "title": "Lumbar support appliance",
+    "applicant": "Patnstr Holdings LLC",
+    "published": "2026-11-17",
+    "priority": "2025-03-11",
+    "elements": [
+      {
+        "key": "A",
+        "label": "압축성 길쭉한 본체",
+        "role": "요추 만곡 수용"
+      },
+      {
+        "key": "B",
+        "label": "길이방향 보어",
+        "role": "블래더 수용 공간"
+      },
+      {
+        "key": "C",
+        "label": "팽창식 블래더",
+        "role": "보어 안 공기주머니"
+      },
+      {
+        "key": "D",
+        "label": "일체형 장착 플랫폼",
+        "role": "블래더 끝단 받침"
+      },
+      {
+        "key": "E",
+        "label": "탄성 돔 펌프",
+        "role": "반복 눌러 가압"
+      },
+      {
+        "key": "F",
+        "label": "공기 배출 기구",
+        "role": "압력 선택 해제"
+      },
+      {
+        "key": "G",
+        "label": "플랫폼 바깥면 배치",
+        "role": "펌프·밸브 위치"
+      }
+    ],
+    "cited_total": 12,
+    "found": {
+      "A": 1,
+      "B": 0,
+      "C": 1,
+      "D": 1,
+      "E": 1,
+      "F": 2,
+      "G": 0
+    },
+    "prior_docs": [
+      {
+        "pub": "CN104553917A",
+        "title": "Manual lumbar pump assembly",
+        "date": "2015-04-29",
+        "examiner": false,
+        "cited": false,
+        "grades": {
+          "A": 1,
+          "B": 0,
+          "C": 1,
+          "D": 1,
+          "E": 1,
+          "F": 2,
+          "G": 0
+        }
+      },
+      {
+        "pub": "JP2023534794A",
+        "title": "BACK FOLLOWING SUPPORT DEVICE, CONTROL METHOD AND CHAIR FOR PREVENTING SITTING FOR A LONG TIME",
+        "date": "2023-08-14",
+        "examiner": false,
+        "cited": false,
+        "grades": {
+          "A": 1,
+          "B": 0,
+          "C": 1,
+          "D": 0,
+          "E": 1,
+          "F": 2,
+          "G": 0
+        }
+      }
+    ],
+    "status": "Active",
+    "family": [
+      "US"
+    ],
+    "url": "https://patents.google.com/patent/US12797275B2/en",
+    "summary": "US12797275B2(Patnstr Holdings LLC, 2026-11-17 공개, 등록 유지)는 허리 만곡부에 끼워 쓰는 요추 지지 쿠션에 관한 특허다. 압축 가능한 길쭉한 쿠션 본체에 길이 방향 구멍을 두고 그 안에 공기주머니를 넣으며, 공기주머니 한쪽 끝에 일체로 형성된 받침판 바깥면에 반복해 누르면 공기압이 올라가는 탄성 돔 펌프와 공기를 일부 빼는 배출 기구를 함께 배치한다. 사용자는 이 두 기구로 공기주머니 안 압력을 조절해 허리 지지 정도를 맞출 수 있다.",
+    "reviewed": "2026-12-18"
+  },
+  {
     "id": "2026-12-17-kinetics",
     "stream": "KINETICS",
     "patent": "KR103053238B1",
