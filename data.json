@@ -1,5 +1,199 @@
 [
   {
+    "id": "2026-12-19-ergonomics",
+    "stream": "ERGONOMICS",
+    "patent": "KR103047471B1",
+    "title": "가압편 및 요추 쿠션이 구비된 자석 복대",
+    "applicant": "주식회사 씨엑스티코리아",
+    "published": "2026-11-12",
+    "priority": "2026-02-04",
+    "elements": [
+      {
+        "key": "A",
+        "label": "신축성 복대 본체",
+        "role": "허리 감쌈"
+      },
+      {
+        "key": "B",
+        "label": "중앙 수직 요추 쿠션",
+        "role": "척추 정렬 유도"
+      },
+      {
+        "key": "C",
+        "label": "척추기립근 위치 자석 쿠션 내 자석열",
+        "role": "자석 배치"
+      },
+      {
+        "key": "D",
+        "label": "외측면 가압편",
+        "role": "자석 반대편 판재"
+      },
+      {
+        "key": "E",
+        "label": "배면 고정·전면 착탈 밴드 유닛",
+        "role": "조임 수단"
+      },
+      {
+        "key": "F",
+        "label": "하나의 재봉부 관통 결합",
+        "role": "시트·본체 일체화"
+      },
+      {
+        "key": "G",
+        "label": "밴드 장력→면 수직 가압",
+        "role": "자석·쿠션 밀착"
+      }
+    ],
+    "cited_total": 10,
+    "found": {
+      "A": 2,
+      "B": 2,
+      "C": 1,
+      "D": 0,
+      "E": 1,
+      "F": 1,
+      "G": 1
+    },
+    "prior_docs": [
+      {
+        "pub": "EP1452155B1",
+        "title": "Back support pad",
+        "date": "2008-03-26",
+        "examiner": false,
+        "cited": false,
+        "grades": {
+          "A": 2,
+          "B": 2,
+          "C": 1,
+          "D": 0,
+          "E": 1,
+          "F": 1,
+          "G": 0
+        }
+      },
+      {
+        "pub": "CN112869928B",
+        "title": "Abdominal compression waist protector",
+        "date": "2025-06-03",
+        "examiner": false,
+        "cited": false,
+        "grades": {
+          "A": 1,
+          "B": 1,
+          "C": 0,
+          "D": 0,
+          "E": 1,
+          "F": 0,
+          "G": 1
+        }
+      }
+    ],
+    "status": "Active",
+    "family": [
+      "KR"
+    ],
+    "url": "https://patents.google.com/patent/KR103047471B1/ko",
+    "summary": "KR103047471B1(주식회사 씨엑스티코리아, 2026-11-12 공개, 등록 유지)은 허리에 두르는 자석 복대에 관한 특허다. 신축성 복대 본체 안쪽 가운데에 세로로 요추 쿠션을 두고, 그 양옆 척추세움근 위치에는 완충재 속에 묻힌 자석을 세로줄로 배치하며, 자석 반대편 바깥면의 판재 가압편 위를 가로질러 덮는 밴드를 앞쪽에 붙였다 뗄 수 있게 한다. 밴드를 당기면 장력이 가압편을 거쳐 자석을 몸 쪽으로 누르는 면 압력으로 바뀌고, 밴드 고정 시트·본체·쿠션 고정 시트를 한 번에 꿰맨 재봉부를 통해 요추 쿠션도 몸에 밀착된다.",
+    "reviewed": "2026-12-19"
+  },
+  {
+    "id": "2026-12-19-mobility",
+    "stream": "MOBILITY",
+    "patent": "KR103027115B1",
+    "title": "족저 교차 근막 경로 기반 착용식 탄성 힘 전환 구조체",
+    "applicant": "주식회사 슬리밍고그룹",
+    "published": "2026-10-06",
+    "priority": "2026-02-11",
+    "elements": [
+      {
+        "key": "A",
+        "label": "발가락 개구 루프형 제1 부재",
+        "role": "발가락 걸기"
+      },
+      {
+        "key": "B",
+        "label": "제1 경로 밴드",
+        "role": "길이방향 연장"
+      },
+      {
+        "key": "C",
+        "label": "이격된 루프형 제2 부재",
+        "role": "다른 발가락 걸기"
+      },
+      {
+        "key": "D",
+        "label": "두 밴드 사선 교차",
+        "role": "교차부 형성"
+      },
+      {
+        "key": "E",
+        "label": "족저 착용 탄성 구조",
+        "role": "발바닥 경로"
+      },
+      {
+        "key": "F",
+        "label": "루프 사이 부채살 부재",
+        "role": "중간 발가락 연결"
+      },
+      {
+        "key": "G",
+        "label": "제3 경로 밴드",
+        "role": "부채살에서 연장"
+      }
+    ],
+    "cited_total": 4,
+    "found": {
+      "A": 1,
+      "B": 2,
+      "C": 1,
+      "D": 1,
+      "E": 1,
+      "F": 0,
+      "G": 1
+    },
+    "prior_docs": [
+      {
+        "pub": "US11285032B2",
+        "title": "Grip enhancement and protection for the feet",
+        "date": "2022-03-29",
+        "examiner": false,
+        "cited": false,
+        "grades": {
+          "A": 1,
+          "B": 2,
+          "C": 1,
+          "D": 1,
+          "E": 1,
+          "F": 0,
+          "G": 1
+        }
+      },
+      {
+        "pub": "AU2023222988B2",
+        "title": "Foot ankle orthosis",
+        "date": "2025-04-24",
+        "examiner": false,
+        "cited": false,
+        "grades": {
+          "A": 1,
+          "B": 1,
+          "C": 0,
+          "D": 0,
+          "E": 1,
+          "F": 0,
+          "G": 0
+        }
+      }
+    ],
+    "status": "Active",
+    "family": [
+      "KR"
+    ],
+    "url": "https://patents.google.com/patent/KR103027115B1/ko",
+    "summary": "KR103027115B1(주식회사 슬리밍고그룹, 2026-10-06 공개, 등록 유지)은 발바닥 쪽에 착용하는 탄성 밴드 구조체에 관한 특허다. 발가락을 끼우는 고리형 루프 부재 두 개에서 각각 밴드가 뻗어 나와 사선으로 교차해 결합하고, 두 루프 사이의 부채살 모양 부재에서 세 번째 밴드가 길이 방향으로 이어진다. 공보는 보행이나 달리기 때 발에 걸리는 하중을 추진에 유리한 방향의 힘으로 바꾸는 것을 목적으로 든다.",
+    "reviewed": "2026-12-19"
+  },
+  {
     "id": "2026-12-18-ergonomics",
     "stream": "ERGONOMICS",
     "patent": "US12797275B2",
