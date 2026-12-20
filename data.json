@@ -1,5 +1,110 @@
 [
   {
+    "id": "2026-12-20-rehab",
+    "stream": "REHAB",
+    "patent": "KR103006971B1",
+    "title": "숙면에 도움을 주는 마사지베개",
+    "applicant": "(주)제스파",
+    "published": "2026-08-20",
+    "priority": "2026-02-10",
+    "elements": [
+      {
+        "key": "A",
+        "label": "쿠션 폼 베개 본체",
+        "role": "몸체"
+      },
+      {
+        "key": "B",
+        "label": "폼 수납 경추 마사지장치",
+        "role": "경추 마사지"
+      },
+      {
+        "key": "C",
+        "label": "폼 배치 온열장치",
+        "role": "온열 제공"
+      },
+      {
+        "key": "D",
+        "label": "구동모터·기어박스·중심축",
+        "role": "롤러 회전 구동"
+      },
+      {
+        "key": "E",
+        "label": "회전바디 사이 장구형 롤러",
+        "role": "마사지 접촉"
+      },
+      {
+        "key": "F",
+        "label": "융기 센터·프론트·리어 폼부",
+        "role": "폼 형상"
+      },
+      {
+        "key": "G",
+        "label": "저면 끼움 설치홈",
+        "role": "플레이트·모터 고정"
+      },
+      {
+        "key": "H",
+        "label": "관통홀 전방 마사지·후방 온열 배치",
+        "role": "부품 배치"
+      }
+    ],
+    "cited_total": 2,
+    "found": {
+      "A": 2,
+      "B": 2,
+      "C": 1,
+      "D": 1,
+      "E": 1,
+      "F": 0,
+      "G": 1,
+      "H": 0
+    },
+    "prior_docs": [
+      {
+        "pub": "KR20230017385A",
+        "title": "Massage pillow",
+        "date": "2023-02-06",
+        "examiner": false,
+        "cited": false,
+        "grades": {
+          "A": 2,
+          "B": 2,
+          "C": 1,
+          "D": 1,
+          "E": 0,
+          "F": 0,
+          "G": 1,
+          "H": 0
+        }
+      },
+      {
+        "pub": "CN111959546A",
+        "title": "Rotation type high-speed railway seat with massage function",
+        "date": "2020-11-20",
+        "examiner": false,
+        "cited": false,
+        "grades": {
+          "A": 0,
+          "B": 1,
+          "C": 1,
+          "D": 1,
+          "E": 1,
+          "F": 0,
+          "G": 0,
+          "H": 0
+        }
+      }
+    ],
+    "status": "Active",
+    "family": [
+      "KR"
+    ],
+    "url": "https://patents.google.com/patent/KR103006971B1/ko",
+    "summary": "KR103006971B1((주)제스파, 2026-08-20 공개, 등록 유지)은 쿠션 폼에 경추 마사지장치와 온열장치를 넣고 베개커버로 덮은 마사지베개에 관한 특허다. 청구항 1의 마사지장치는 베이스플레이트 위 구동모터가 기어박스를 거쳐 한 쌍의 서포터를 관통하는 중심축을 돌리고, 중심축에 끼운 한 쌍의 회전바디 사이에 장구형 롤러를 회전 가능하게 조립한 구조다. 폼은 베이스폼부 위로 융기한 센터폼부와 전후좌우 네 개의 융기 폼부로 이루어지고, 저면에서 베이스플레이트·구동모터를 끼워 고정하는 설치홈을 두며, 센터폼부를 상하로 관통하는 관통홀 앞쪽에 마사지설치홈, 뒤쪽에 온열설치홈을 배치한다.",
+    "reviewed": "2026-12-20"
+  },
+  {
     "id": "2026-12-19-ergonomics",
     "stream": "ERGONOMICS",
     "patent": "KR103047471B1",
