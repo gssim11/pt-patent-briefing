@@ -1,5 +1,118 @@
 [
   {
+    "id": "2026-12-22-bath_ergo",
+    "stream": "BATH_ERGO",
+    "patent": "KR103004021B1",
+    "title": "고령자를 위한 좌변기용 안전장치",
+    "applicant": "이승희",
+    "published": "2026-08-13",
+    "priority": "2025-04-23",
+    "elements": [
+      {
+        "key": "A",
+        "label": "좌변기 둘레 프레임",
+        "role": "앞쪽과 양옆에 설치"
+      },
+      {
+        "key": "B",
+        "label": "분리형 팔걸이",
+        "role": "프레임 상부 양측 결합"
+      },
+      {
+        "key": "C",
+        "label": "회전형·고정형 팔걸이 조합",
+        "role": "한쪽은 회전, 벽 쪽은 고정"
+      },
+      {
+        "key": "D",
+        "label": "프레임 연결몸체",
+        "role": "제1·제2프레임 분리 결합"
+      },
+      {
+        "key": "E",
+        "label": "좌변기 양옆 가압 고정",
+        "role": "제1프레임 단부 고정부재"
+      },
+      {
+        "key": "F",
+        "label": "좌변기 뒤쪽 밴드 고정",
+        "role": "한 쌍의 고정체를 잇는 밴드"
+      },
+      {
+        "key": "G",
+        "label": "길이가 다른 두 밴드의 버클",
+        "role": "버클을 옆면에 배치"
+      }
+    ],
+    "cited_total": 5,
+    "found": {
+      "A": 2,
+      "B": 1,
+      "C": 1,
+      "D": 1,
+      "E": 2,
+      "F": 2,
+      "G": 2
+    },
+    "prior_docs": [
+      {
+        "pub": "JP4137477B2",
+        "title": "Handrail device for toilet",
+        "date": "2008-08-20",
+        "examiner": true,
+        "cited": true,
+        "grades": {
+          "A": 1,
+          "B": 1,
+          "C": 1,
+          "D": 1,
+          "E": 1,
+          "F": 2,
+          "G": 2
+        }
+      },
+      {
+        "pub": "JP2009297465A",
+        "title": "Handrail for toilet",
+        "date": "2009-12-24",
+        "examiner": true,
+        "cited": true,
+        "grades": {
+          "A": 2,
+          "B": 1,
+          "C": 1,
+          "D": 1,
+          "E": 2,
+          "F": 0,
+          "G": 0
+        }
+      },
+      {
+        "pub": "CN113384181B",
+        "title": "Closestool for apartment for old age with supplementary function of standing",
+        "date": "2023-01-13",
+        "examiner": false,
+        "cited": false,
+        "grades": {
+          "A": 1,
+          "B": 0,
+          "C": 0,
+          "D": 0,
+          "E": 0,
+          "F": 1,
+          "G": 1
+        }
+      }
+    ],
+    "status": "Active",
+    "family": [
+      "KR"
+    ],
+    "url": "https://patents.google.com/patent/KR103004021B1/ko",
+    "summary": "KR103004021B1(이승희, 2026-08-13 공개, 등록 유지)은 고령자가 좌변기에 앉고 일어설 때 손으로 짚도록 좌변기에 설치하는 안전장치에 관한 특허다. 좌변기를 감싸는 분리 조립식 프레임 위에 회전형 팔걸이와 벽 쪽의 고정형 팔걸이를 두고, 프레임은 좌변기 양옆과 뒤쪽을 눌러 고정한다. 뒤쪽 고정에는 길이가 서로 다른 두 밴드를 써서 버클이 좌변기 한쪽 옆면에 오도록 한다.",
+    "reviewed": "2026-12-22"
+  },
+  {
     "id": "2026-12-21-ergonomics",
     "stream": "ERGONOMICS",
     "patent": "KR102984469B1",
