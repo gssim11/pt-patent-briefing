@@ -1,5 +1,457 @@
 [
   {
+    "id": "2026-12-24-bath_ergo",
+    "stream": "BATH_ERGO",
+    "patent": "KR200501017Y1",
+    "title": "목욕 의자",
+    "applicant": "이만순",
+    "published": "2026-12-10",
+    "priority": "2025-05-21",
+    "elements": [
+      {
+        "key": "A",
+        "label": "목욕용 의자 골격",
+        "role": "다리·팔걸이·등받이·시트"
+      },
+      {
+        "key": "B",
+        "label": "하나의 지지유닛",
+        "role": "팔걸이·등받이·시트 결합"
+      },
+      {
+        "key": "C",
+        "label": "다리부 위 회전 결합",
+        "role": "지지유닛 회전"
+      },
+      {
+        "key": "D",
+        "label": "걸림홈이 난 단일 몸체",
+        "role": "일정 각도마다 홈"
+      },
+      {
+        "key": "E",
+        "label": "몸체 안 동축 회전축",
+        "role": "지지유닛에 고정"
+      },
+      {
+        "key": "F",
+        "label": "탄성 스토퍼",
+        "role": "홈에 끼워 회전 정지"
+      },
+      {
+        "key": "G",
+        "label": "돌출 걸림턱",
+        "role": "회전각도 제한"
+      }
+    ],
+    "cited_total": 5,
+    "found": {
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "D": 1,
+      "E": 1,
+      "F": 1,
+      "G": 1
+    },
+    "prior_docs": [
+      {
+        "pub": "JP6143334B2",
+        "title": "Bathroom chair",
+        "date": "2017-06-07",
+        "examiner": true,
+        "cited": true,
+        "grades": {
+          "A": 2,
+          "B": 2,
+          "C": 2,
+          "D": 1,
+          "E": 1,
+          "F": 1,
+          "G": 1
+        }
+      },
+      {
+        "pub": "JP4490722B2",
+        "title": "Nursing shower chair",
+        "date": "2010-06-30",
+        "examiner": true,
+        "cited": true,
+        "grades": {
+          "A": 2,
+          "B": 0,
+          "C": 1,
+          "D": 1,
+          "E": 1,
+          "F": 1,
+          "G": 1
+        }
+      }
+    ],
+    "status": "Active",
+    "family": [
+      "KR"
+    ],
+    "url": "https://patents.google.com/patent/KR200501017Y1/ko",
+    "summary": "KR200501017Y1(이만순, 2026-12-10 공고, 등록 유지)은 노약자나 신체가 불편한 사람, 유아를 목욕시킬 때 쓰는 회전식 목욕 의자에 관한 등록실용신안이다. 팔걸이부·등받이부·시트부가 하나의 지지유닛에 결합되어 다리부 위에서 함께 회전하고, 다리부 쪽 몸체의 둘레에 일정한 각도마다 난 걸림홈에 스토퍼가 탄성적으로 끼워져 회전을 멈춘다. 몸체 일부가 바깥으로 돌출된 걸림턱은 회전하는 각도를 제한한다.",
+    "reviewed": "2026-12-24"
+  },
+  {
+    "id": "2026-12-24-kinetics",
+    "stream": "KINETICS",
+    "patent": "US12752155B1",
+    "title": "Grip strength enhancement device",
+    "applicant": "Xiaolu Wu",
+    "published": "2026-10-06",
+    "priority": "2025-12-23",
+    "elements": [
+      {
+        "key": "A",
+        "label": "축으로 연결된 두 암",
+        "role": "벌어지고 오므려짐"
+      },
+      {
+        "key": "B",
+        "label": "손 모양에 맞춘 두 손잡이",
+        "role": "엄지두덩·손가락 접촉"
+      },
+      {
+        "key": "C",
+        "label": "고리·후크 인장 스프링",
+        "role": "두 암을 벌리는 힘"
+      },
+      {
+        "key": "D",
+        "label": "노브와 나사",
+        "role": "제한 슬롯 안에서 회전"
+      },
+      {
+        "key": "E",
+        "label": "슬롯을 따라 움직이는 너트",
+        "role": "스프링 초기 길이 조절"
+      },
+      {
+        "key": "F",
+        "label": "양 끝 정지면",
+        "role": "너트·후크 이동 제한"
+      },
+      {
+        "key": "G",
+        "label": "슬롯 끝 단차부",
+        "role": "관통 슬롯 안 첫 정지면"
+      }
+    ],
+    "cited_total": 14,
+    "found": {
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "D": 2,
+      "E": 2,
+      "F": 0,
+      "G": 0
+    },
+    "prior_docs": [
+      {
+        "pub": "US20040003687A1",
+        "title": "Handgrip",
+        "date": "2004-01-08",
+        "examiner": true,
+        "cited": true,
+        "grades": {
+          "A": 2,
+          "B": 1,
+          "C": 2,
+          "D": 2,
+          "E": 2,
+          "F": 0,
+          "G": 0
+        }
+      },
+      {
+        "pub": "US20190255383A1",
+        "title": "Hand grip",
+        "date": "2019-08-22",
+        "examiner": true,
+        "cited": true,
+        "grades": {
+          "A": 1,
+          "B": 2,
+          "C": 1,
+          "D": 2,
+          "E": 2,
+          "F": 0,
+          "G": 0
+        }
+      },
+      {
+        "pub": "KR102256111B1",
+        "title": "Hand grip",
+        "date": "2021-05-25",
+        "examiner": false,
+        "cited": false,
+        "grades": {
+          "A": 2,
+          "B": 1,
+          "C": 2,
+          "D": 0,
+          "E": 1,
+          "F": 0,
+          "G": 0
+        }
+      }
+    ],
+    "status": "Active",
+    "family": [
+      "US"
+    ],
+    "url": "https://patents.google.com/patent/US12752155B1/en",
+    "summary": "US12752155B1(Xiaolu Wu, 2026-10-06 공고, 등록 유지)은 스프링의 세기를 조절할 수 있는 악력 운동기구에 관한 특허다. 축으로 연결된 두 암의 아래쪽에 엄지두덩과 손가락에 맞춘 손잡이가 있고, 위쪽에서는 인장 스프링이 두 암을 벌리는 방향으로 당긴다. 노브로 나사를 돌리면 스프링 후크가 걸린 너트가 제한 슬롯을 따라 움직여 스프링의 처음 늘어난 길이가 달라지며, 슬롯 양 끝의 정지면이 너트와 후크의 이동 범위를 제한한다.",
+    "reviewed": "2026-12-24"
+  },
+  {
+    "id": "2026-12-24-ergonomics",
+    "stream": "ERGONOMICS",
+    "patent": "KR102980339B1",
+    "title": "등판 각도 조절이 가능한 좌식형 에어 의자",
+    "applicant": "이군",
+    "published": "2026-06-19",
+    "priority": "2026-01-30",
+    "elements": [
+      {
+        "key": "A",
+        "label": "공기 주입 좌판",
+        "role": "앉는 면 지지"
+      },
+      {
+        "key": "B",
+        "label": "공기 주입 등판",
+        "role": "등 지지"
+      },
+      {
+        "key": "C",
+        "label": "가로 통 모양 공기 지지대",
+        "role": "등판 뒤에서 각도 조절"
+      },
+      {
+        "key": "D",
+        "label": "수직 파일사 원단",
+        "role": "위아래 시트 간격 유지"
+      },
+      {
+        "key": "E",
+        "label": "안쪽 시트를 잘라 만든 코너부",
+        "role": "세 곳 이상 절취"
+      },
+      {
+        "key": "F",
+        "label": "별도 조각 시트 접합",
+        "role": "절취 단부 맞댐"
+      },
+      {
+        "key": "G",
+        "label": "띠 모양 테두리 시트",
+        "role": "둘레 밀폐"
+      }
+    ],
+    "cited_total": 3,
+    "found": {
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "D": 0,
+      "E": 0,
+      "F": 0,
+      "G": 1
+    },
+    "prior_docs": [
+      {
+        "pub": "US20010040403A1",
+        "title": "Portable recliner assembly",
+        "date": "2001-11-15",
+        "examiner": true,
+        "cited": true,
+        "grades": {
+          "A": 2,
+          "B": 2,
+          "C": 2,
+          "D": 0,
+          "E": 0,
+          "F": 0,
+          "G": 0
+        }
+      },
+      {
+        "pub": "US11639041B2",
+        "title": "Process for producing anti-gravity balance massage type buffer convection airbag and airbag cushion",
+        "date": "2023-05-02",
+        "examiner": false,
+        "cited": false,
+        "grades": {
+          "A": 1,
+          "B": 1,
+          "C": 0,
+          "D": 0,
+          "E": 0,
+          "F": 0,
+          "G": 0
+        }
+      },
+      {
+        "pub": "US9962122B2",
+        "title": "Underbody warming systems",
+        "date": "2018-05-08",
+        "examiner": false,
+        "cited": false,
+        "grades": {
+          "A": 1,
+          "B": 0,
+          "C": 0,
+          "D": 0,
+          "E": 0,
+          "F": 0,
+          "G": 1
+        }
+      }
+    ],
+    "status": "Active",
+    "family": [
+      "KR"
+    ],
+    "url": "https://patents.google.com/patent/KR102980339B1/ko",
+    "summary": "KR102980339B1(이군, 2026-06-19 공고, 등록 유지)은 공기를 넣어 쓰는 좌식 의자의 등판 각도를 조절하는 구조에 관한 특허다. 공기 주입식 좌판과 등판이 이어지고, 등판 뒷면에 가로로 놓인 통 모양의 공기 주입식 지지대가 등판과 바닥 사이에 닿아 등판의 기울기를 조절한다. 청구항 1은 위아래 시트 사이에 실을 수직으로 배열한 원단을 쓰고, 안쪽 시트를 세 군데 이상 잘라 맞댄 뒤 조각 시트로 접합해 꺾이는 코너부를 만들며, 열린 둘레를 띠 모양 테두리 시트로 막는 제작 구조까지 한정한다.",
+    "reviewed": "2026-12-24"
+  },
+  {
+    "id": "2026-12-24-mobility",
+    "stream": "MOBILITY",
+    "patent": "KR103034433B1",
+    "title": "시각장애인 보행 보조 장치 제어 방법 및 장치",
+    "applicant": "주식회사 페이크아이즈",
+    "published": "2026-10-15",
+    "priority": "2025-12-31",
+    "elements": [
+      {
+        "key": "A",
+        "label": "전방 카메라",
+        "role": "보행 앞쪽 영상 획득"
+      },
+      {
+        "key": "B",
+        "label": "인공지능 방해물 추출",
+        "role": "영상에서 방해물 인식"
+      },
+      {
+        "key": "C",
+        "label": "음성 안내 생성·출력",
+        "role": "방해물 정보 전달"
+      },
+      {
+        "key": "D",
+        "label": "보행 속도 반영",
+        "role": "안내 조건 조정"
+      },
+      {
+        "key": "E",
+        "label": "주변 소음 반영",
+        "role": "안내 조건 조정"
+      },
+      {
+        "key": "F",
+        "label": "최근 안내 이력 반영",
+        "role": "안내 조건 조정"
+      },
+      {
+        "key": "G",
+        "label": "조정된 조건으로 출력",
+        "role": "세 정보를 함께 사용"
+      }
+    ],
+    "cited_total": 8,
+    "found": {
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "D": 1,
+      "E": 0,
+      "F": 0,
+      "G": 0
+    },
+    "prior_docs": [
+      {
+        "pub": "KR20250071758A",
+        "title": "Walking assistance device and method for the visually impaired using real-time image processing",
+        "date": "2025-05-22",
+        "examiner": true,
+        "cited": true,
+        "grades": {
+          "A": 2,
+          "B": 2,
+          "C": 2,
+          "D": 0,
+          "E": 0,
+          "F": 0,
+          "G": 0
+        }
+      },
+      {
+        "pub": "KR20220083878A",
+        "title": "Walkers for blind person",
+        "date": "2022-06-21",
+        "examiner": false,
+        "cited": false,
+        "grades": {
+          "A": 2,
+          "B": 2,
+          "C": 2,
+          "D": 0,
+          "E": 0,
+          "F": 0,
+          "G": 0
+        }
+      },
+      {
+        "pub": "WO2019123622A1",
+        "title": "Guiding device",
+        "date": "2019-06-27",
+        "examiner": false,
+        "cited": false,
+        "grades": {
+          "A": 2,
+          "B": 0,
+          "C": 2,
+          "D": 1,
+          "E": 0,
+          "F": 0,
+          "G": 0
+        }
+      },
+      {
+        "pub": "JP6948325B2",
+        "title": "Information processing equipment, information processing methods, and programs",
+        "date": "2021-10-13",
+        "examiner": false,
+        "cited": false,
+        "grades": {
+          "A": 1,
+          "B": 0,
+          "C": 2,
+          "D": 0,
+          "E": 0,
+          "F": 0,
+          "G": 0
+        }
+      }
+    ],
+    "status": "Active",
+    "family": [
+      "KR"
+    ],
+    "url": "https://patents.google.com/patent/KR103034433B1/ko",
+    "summary": "KR103034433B1(주식회사 페이크아이즈, 2026-10-15 공고, 등록 유지)은 시각장애인 보행 보조 장치가 음성 안내를 내보내는 방식을 제어하는 방법과 장치에 관한 특허다. 장치의 전방 카메라로 찍은 보행 방향 이미지에서 인공지능 학습 모델이 방해물 정보를 뽑아 음성 안내를 만든다. 안내를 내보낼 때는 보행 속도, 주변 소음, 최근 안내 이력을 함께 수집해 출력 조건을 조정한다.",
+    "reviewed": "2026-12-24"
+  },
+  {
     "id": "2026-12-22-bath_ergo",
     "stream": "BATH_ERGO",
     "patent": "KR103004021B1",
