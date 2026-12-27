@@ -1,5 +1,482 @@
 [
   {
+    "id": "2026-12-27-ergonomics",
+    "stream": "ERGONOMICS",
+    "patent": "KR102968666B1",
+    "title": "사무용 의자",
+    "applicant": "주식회사 대하체어스",
+    "published": "2026-05-26",
+    "priority": "2026-01-14",
+    "elements": [
+      {
+        "key": "A",
+        "label": "팔걸이 사이 회전 등판",
+        "role": "좌판 고정 팔걸이에 축 결합"
+      },
+      {
+        "key": "B",
+        "label": "회전각 제한부",
+        "role": "틸팅 각도 제한"
+      },
+      {
+        "key": "C",
+        "label": "걸림홈부",
+        "role": "등판 외측면의 잠금 홈"
+      },
+      {
+        "key": "D",
+        "label": "직선 이동 작동로드",
+        "role": "홈에 넣고 빼는 핀"
+      },
+      {
+        "key": "E",
+        "label": "캠레버",
+        "role": "고부면·저부면으로 로드 당김"
+      },
+      {
+        "key": "F",
+        "label": "탄성스프링",
+        "role": "로드를 홈 쪽으로 밂"
+      },
+      {
+        "key": "G",
+        "label": "캠부 안내면·안착면",
+        "role": "로드 외주면이 닿는 원호면"
+      }
+    ],
+    "cited_total": 2,
+    "found": {
+      "A": 0,
+      "B": 0,
+      "C": 1,
+      "D": 2,
+      "E": 2,
+      "F": 2,
+      "G": 1
+    },
+    "prior_docs": [
+      {
+        "pub": "JP2025060159A",
+        "title": "Chair and chair operating mechanism",
+        "date": "2025-04-10",
+        "examiner": false,
+        "cited": false,
+        "grades": {
+          "A": 0,
+          "B": 0,
+          "C": 1,
+          "D": 2,
+          "E": 1,
+          "F": 2,
+          "G": 0
+        }
+      },
+      {
+        "pub": "JP2017113466A",
+        "title": "Arm rest device of chair",
+        "date": "2017-06-29",
+        "examiner": true,
+        "cited": true,
+        "grades": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 1,
+          "E": 2,
+          "F": 1,
+          "G": 1
+        }
+      }
+    ],
+    "status": "Active",
+    "family": [
+      "KR"
+    ],
+    "url": "https://patents.google.com/patent/KR102968666B1/ko",
+    "summary": "KR102968666B1(주식회사 대하체어스, 2026-05-26 공고, 등록 유지)은 등판의 기울기를 바꾸고 고정할 수 있는 사무용 의자에 관한 특허다. 등판은 좌판에 고정된 두 팔걸이 사이에서 축을 중심으로 돌고, 회전각 제한부가 도는 범위를 정한다. 팔걸이 바깥의 캠레버를 돌리면 작동로드가 등판 옆면의 걸림홈에서 빠지고, 반대로 돌리면 스프링 힘으로 다시 끼워져 등판이 잠긴다.",
+    "reviewed": "2026-12-27"
+  },
+  {
+    "id": "2026-12-26-kinetics",
+    "stream": "KINETICS",
+    "patent": "KR103043294B1",
+    "title": "스탠딩 및 시티드 겸용 로우 운동기구",
+    "applicant": "(주)뉴텍웰니스",
+    "published": "2026-11-04",
+    "priority": "2025-12-17",
+    "elements": [
+      {
+        "key": "A",
+        "label": "세 개의 발판부",
+        "role": "프레임 여러 지점의 발 지지"
+      },
+      {
+        "key": "B",
+        "label": "접이식 시트",
+        "role": "지지프레임에 접힘"
+      },
+      {
+        "key": "C",
+        "label": "위치 조절 지지쿠션",
+        "role": "몸통 받침"
+      },
+      {
+        "key": "D",
+        "label": "회동 운동암 한 쌍",
+        "role": "운동 동작에 따라 회전"
+      },
+      {
+        "key": "E",
+        "label": "핸들부",
+        "role": "사용자가 잡음"
+      },
+      {
+        "key": "F",
+        "label": "중량 원판 안착부",
+        "role": "중량 저항 제공"
+      },
+      {
+        "key": "G",
+        "label": "탄성밴드부",
+        "role": "운동암과 프레임을 이음"
+      }
+    ],
+    "cited_total": 1,
+    "found": {
+      "A": 1,
+      "B": 0,
+      "C": 2,
+      "D": 2,
+      "E": 2,
+      "F": 1,
+      "G": 1
+    },
+    "prior_docs": [
+      {
+        "pub": "KR102610310B1",
+        "title": "Two-way Row Machine",
+        "date": "2023-12-06",
+        "examiner": false,
+        "cited": true,
+        "grades": {
+          "A": 1,
+          "B": 0,
+          "C": 2,
+          "D": 2,
+          "E": 2,
+          "F": 0,
+          "G": 0
+        }
+      },
+      {
+        "pub": "US20210197010A1",
+        "title": "Exercise machine with lifting arm",
+        "date": "2021-07-01",
+        "examiner": false,
+        "cited": false,
+        "grades": {
+          "A": 1,
+          "B": 0,
+          "C": 1,
+          "D": 2,
+          "E": 2,
+          "F": 1,
+          "G": 1
+        }
+      }
+    ],
+    "status": "Active",
+    "family": [
+      "KR"
+    ],
+    "url": "https://patents.google.com/patent/KR103043294B1/ko",
+    "summary": "KR103043294B1((주)뉴텍웰니스, 2026-11-04 공고, 등록 유지)은 서서도 앉아서도 쓸 수 있는 로우 운동기구에 관한 특허다. 프레임 여러 지점에 세 개의 발판부가 있고, 접이식 시트와 위치를 조절할 수 있는 지지쿠션이 몸을 받친다. 손잡이가 달린 한 쌍의 운동암이 회동하며, 암에 얹은 중량 원판과 암·프레임을 잇는 탄성밴드가 함께 저항을 준다.",
+    "reviewed": "2026-12-27"
+  },
+  {
+    "id": "2026-12-25-bath_ergo",
+    "stream": "BATH_ERGO",
+    "patent": "US12813661B1",
+    "title": "Shower safety belt system",
+    "applicant": "Glen J. Kelley",
+    "published": "2026-12-01",
+    "priority": "2025-04-17",
+    "elements": [
+      {
+        "key": "A",
+        "label": "네 개의 브래킷",
+        "role": "네 손잡이에 각각 고정"
+      },
+      {
+        "key": "B",
+        "label": "벨트형 하네스",
+        "role": "안쪽 벨트와 유연한 겉감"
+      },
+      {
+        "key": "C",
+        "label": "C클램프와 고리나사",
+        "role": "칼라와 나비나사로 조임"
+      },
+      {
+        "key": "D",
+        "label": "수평 유연 줄",
+        "role": "두 브래킷 사이"
+      },
+      {
+        "key": "E",
+        "label": "수직 유연 줄",
+        "role": "다른 두 브래킷 사이"
+      },
+      {
+        "key": "F",
+        "label": "줄 끝 고리 구조",
+        "role": "케이블타이로 묶음"
+      },
+      {
+        "key": "G",
+        "label": "카라비너와 끈 연결부",
+        "role": "줄과 하네스를 이음"
+      }
+    ],
+    "cited_total": 73,
+    "found": {
+      "A": 1,
+      "B": 2,
+      "C": 1,
+      "D": 0,
+      "E": 1,
+      "F": 0,
+      "G": 1
+    },
+    "prior_docs": [
+      {
+        "pub": "US3491726A",
+        "title": "Shower safety belt",
+        "date": "1970-01-27",
+        "examiner": true,
+        "cited": true,
+        "grades": {
+          "A": 1,
+          "B": 2,
+          "C": 0,
+          "D": 0,
+          "E": 1,
+          "F": 0,
+          "G": 1
+        }
+      },
+      {
+        "pub": "US3056571A",
+        "title": "Hose holder",
+        "date": "1962-10-02",
+        "examiner": true,
+        "cited": true,
+        "grades": {
+          "A": 0,
+          "B": 0,
+          "C": 1,
+          "D": 0,
+          "E": 0,
+          "F": 0,
+          "G": 0
+        }
+      }
+    ],
+    "status": "Active",
+    "family": [
+      "US"
+    ],
+    "url": "https://patents.google.com/patent/US12813661B1/en",
+    "summary": "US12813661B1(Glen J. Kelley, 2026-12-01 공고, 등록 유지)은 샤워 중 넘어지는 것을 막기 위한 안전 벨트 시스템에 관한 특허다. 욕실 손잡이 네 곳에 C클램프와 고리 달린 나비나사로 된 브래킷을 고정하고, 브래킷 사이에 수평·수직 방향의 유연한 줄을 건다. 안쪽 벨트를 유연한 겉감으로 감싼 하네스는 카라비너와 끈 연결부로 이 줄에 연결된다.",
+    "reviewed": "2026-12-27"
+  },
+  {
+    "id": "2026-12-25-kinetics",
+    "stream": "KINETICS",
+    "patent": "KR103065270B1",
+    "title": "사용 각도 조절이 가능한 힙 로만체어",
+    "applicant": "(주)뉴텍웰니스",
+    "published": "2026-12-18",
+    "priority": "2026-08-11",
+    "elements": [
+      {
+        "key": "A",
+        "label": "프레임과 발판",
+        "role": "지면 지지와 발 디딤"
+      },
+      {
+        "key": "B",
+        "label": "회동 지지부",
+        "role": "하지를 받쳐 운동 자세 형성"
+      },
+      {
+        "key": "C",
+        "label": "중량부와 저항전달부",
+        "role": "웨이트블록 하중 전달"
+      },
+      {
+        "key": "D",
+        "label": "이중잠금부",
+        "role": "설정 각도로 고정"
+      },
+      {
+        "key": "E",
+        "label": "회동 스토퍼부",
+        "role": "회동 반경 제한·각도 조절"
+      },
+      {
+        "key": "F",
+        "label": "무릎지지패드 높이 조절",
+        "role": "회동본체에 대한 높이"
+      },
+      {
+        "key": "G",
+        "label": "다리후면지지부 각도 조절",
+        "role": "뒤쪽에서 다리 지지"
+      }
+    ],
+    "cited_total": 2,
+    "found": {
+      "A": 2,
+      "B": 1,
+      "C": 2,
+      "D": 1,
+      "E": 1,
+      "F": 1,
+      "G": 0
+    },
+    "prior_docs": [
+      {
+        "pub": "US20260115522A1",
+        "title": "Selectorized back extension machine",
+        "date": "2026-04-30",
+        "examiner": true,
+        "cited": true,
+        "grades": {
+          "A": 2,
+          "B": 1,
+          "C": 2,
+          "D": 1,
+          "E": 0,
+          "F": 1,
+          "G": 0
+        }
+      },
+      {
+        "pub": "US11759668B2",
+        "title": "Exercise machine with lifting arm",
+        "date": "2023-09-19",
+        "examiner": false,
+        "cited": false,
+        "grades": {
+          "A": 1,
+          "B": 1,
+          "C": 2,
+          "D": 0,
+          "E": 1,
+          "F": 0,
+          "G": 0
+        }
+      }
+    ],
+    "status": "Active",
+    "family": [
+      "KR"
+    ],
+    "url": "https://patents.google.com/patent/KR103065270B1/ko",
+    "summary": "KR103065270B1((주)뉴텍웰니스, 2026-12-18 공고, 등록 유지)은 사용 각도를 조절할 수 있는 힙 로만체어에 관한 특허다. 하지를 받치는 회동지지부가 프레임에 회동 가능하게 결합되고, 이중잠금부가 설정한 각도로 고정하며 각도 조절식 스토퍼가 회동 범위를 제한한다. 사용자는 뒤쪽 웨이트블록에 연결된 저항전달부를 잡고 운동하며, 무릎지지패드의 높이와 다리후면지지부의 각도도 조절할 수 있다.",
+    "reviewed": "2026-12-27"
+  },
+  {
+    "id": "2026-12-25-ergonomics",
+    "stream": "ERGONOMICS",
+    "patent": "US12827874B2",
+    "title": "Height-adjustable back correction belt",
+    "applicant": "Fit Geno Llc",
+    "published": "2026-12-15",
+    "priority": "2025-12-31",
+    "elements": [
+      {
+        "key": "A",
+        "label": "허리띠와 어깨끈",
+        "role": "허리띠 위쪽 양옆"
+      },
+      {
+        "key": "B",
+        "label": "어깨끈 관통 슬리브",
+        "role": "두 어깨끈 사이"
+      },
+      {
+        "key": "C",
+        "label": "허리띠 중앙 고정부",
+        "role": "위쪽 가운데"
+      },
+      {
+        "key": "D",
+        "label": "슬리브 뒤 슬라이딩부",
+        "role": "고정부 위쪽에 놓임"
+      },
+      {
+        "key": "E",
+        "label": "홈과 고정 부재의 승강 결합",
+        "role": "높이 조절"
+      },
+      {
+        "key": "F",
+        "label": "제한 조립체",
+        "role": "고정 부재와 홈 사이"
+      }
+    ],
+    "cited_total": 17,
+    "found": {
+      "A": 2,
+      "B": 1,
+      "C": 2,
+      "D": 2,
+      "E": 2,
+      "F": 1
+    },
+    "prior_docs": [
+      {
+        "pub": "US20230181408A1",
+        "title": "Interface system in an exoskeleton",
+        "date": "2023-06-15",
+        "examiner": true,
+        "cited": true,
+        "grades": {
+          "A": 2,
+          "B": 1,
+          "C": 2,
+          "D": 2,
+          "E": 2,
+          "F": 1
+        }
+      },
+      {
+        "pub": "CN107898544A",
+        "title": "A kind of chest and back apparatus for correcting",
+        "date": "2018-04-13",
+        "examiner": false,
+        "cited": false,
+        "grades": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0,
+          "E": 1,
+          "F": 1
+        }
+      }
+    ],
+    "status": "Active",
+    "family": [
+      "US"
+    ],
+    "url": "https://patents.google.com/patent/US12827874B2/en",
+    "summary": "US12827874B2(Fit Geno Llc, 2026-12-15 공고, 등록 유지)는 높이를 조절할 수 있는 등 자세 교정 벨트에 관한 특허다. 허리띠 위쪽 양옆에 어깨끈이 있고, 두 어깨끈 사이에 끈이 지나는 슬리브가 놓인다. 슬리브 뒤쪽 슬라이딩부의 홈에 허리띠 중앙 고정부의 고정 부재가 끼워져 위아래로 움직이며, 그 사이의 제한 조립체가 조절 위치를 잡아 준다.",
+    "reviewed": "2026-12-27"
+  },
+  {
     "id": "2026-12-24-bath_ergo",
     "stream": "BATH_ERGO",
     "patent": "KR200501017Y1",
