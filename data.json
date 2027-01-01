@@ -1,5 +1,304 @@
 [
   {
+    "id": "2027-01-01-adl_assist",
+    "stream": "ADL_ASSIST",
+    "patent": "KR103069211B1",
+    "title": "스마트 젓가락 및 이를 이용한 식사 행위 측정 방법",
+    "applicant": "김민",
+    "published": "2026-12-28",
+    "priority": "2026-11-26",
+    "elements": [
+      {
+        "key": "A",
+        "label": "젓가락 두 짝",
+        "role": "음식물 집기"
+      },
+      {
+        "key": "B",
+        "label": "자기장 센서",
+        "role": "두 짝의 상대 위치 감지"
+      },
+      {
+        "key": "C",
+        "label": "반대쪽 자성체",
+        "role": "감지할 자기장 형성"
+      },
+      {
+        "key": "D",
+        "label": "관성센서",
+        "role": "자세·움직임 감지"
+      },
+      {
+        "key": "E",
+        "label": "개폐·움직임 상태 판별",
+        "role": "두 센서 신호 융합"
+      },
+      {
+        "key": "F",
+        "label": "유효 식사 동작 순서 판단",
+        "role": "집기·운반·복귀 순서"
+      },
+      {
+        "key": "G",
+        "label": "식사 동작 횟수 계수",
+        "role": "조건 충족 때만 계수"
+      }
+    ],
+    "cited_total": 8,
+    "found": {
+      "A": 2,
+      "B": 0,
+      "C": 0,
+      "D": 2,
+      "E": 1,
+      "F": 1,
+      "G": 2
+    },
+    "prior_docs": [
+      {
+        "pub": "JP2006239272A",
+        "title": "Eating utensils",
+        "date": "2006-09-14",
+        "examiner": false,
+        "cited": true,
+        "grades": {
+          "A": 2,
+          "B": 0,
+          "C": 0,
+          "D": 2,
+          "E": 1,
+          "F": 1,
+          "G": 2
+        }
+      },
+      {
+        "pub": "JP2015225277A",
+        "title": "Chopstick motion feature determination device,chopstick motion feature determination system, method for operating chopstick motion feature determination device, and computer program",
+        "date": "2015-12-14",
+        "examiner": false,
+        "cited": true,
+        "grades": {
+          "A": 2,
+          "B": 0,
+          "C": 0,
+          "D": 2,
+          "E": 1,
+          "F": 0,
+          "G": 1
+        }
+      },
+      {
+        "pub": "JP2020137927A",
+        "title": "Eating judgment system, computer program and information equipment",
+        "date": "2020-09-03",
+        "examiner": false,
+        "cited": true,
+        "grades": {
+          "A": 1,
+          "B": 0,
+          "C": 0,
+          "D": 2,
+          "E": 1,
+          "F": 1,
+          "G": 0
+        }
+      }
+    ],
+    "status": "Active",
+    "family": [
+      "KR"
+    ],
+    "url": "https://patents.google.com/patent/KR103069211B1/ko",
+    "summary": "KR103069211B1(김민, 2026-12-28 공고, 등록 유지)은 젓가락질을 감지해 식사 동작 횟수를 세는 스마트 젓가락과 그 측정 방법에 관한 특허다. 한쪽 젓가락에는 자기장 센서와 관성센서를, 다른 쪽에는 자성체를 두어 젓가락이 벌어지고 오므려지는 상태와 움직임을 함께 판별한다. 두 상태가 미리 정한 식사 동작의 순서대로 이어질 때만 횟수를 한 번 센다.",
+    "reviewed": "2027-01-02"
+  },
+  {
+    "id": "2026-12-31-ergonomics",
+    "stream": "ERGONOMICS",
+    "patent": "US12788608B2",
+    "title": "Frontal supportive orthosis",
+    "applicant": "Aspen Medical Products, Llc",
+    "published": "2026-11-10",
+    "priority": "2024-11-19",
+    "elements": [
+      {
+        "key": "A",
+        "label": "벨트 풀리 베이스 한 쌍",
+        "role": "조임부의 벨트 쪽"
+      },
+      {
+        "key": "B",
+        "label": "스트랩 풀리 베이스 한 쌍",
+        "role": "조임부의 안쪽"
+      },
+      {
+        "key": "C",
+        "label": "코드 한 쌍",
+        "role": "양쪽 풀리 베이스 연결"
+      },
+      {
+        "key": "D",
+        "label": "탄성 스트랩",
+        "role": "스트랩 풀리 베이스끼리 연결"
+      },
+      {
+        "key": "E",
+        "label": "벨트 암 한 쌍",
+        "role": "조임부에서 바깥으로 연장"
+      },
+      {
+        "key": "F",
+        "label": "조임 스트랩 한 쌍",
+        "role": "벨트 암 끝과 조임부 결합"
+      }
+    ],
+    "cited_total": 20,
+    "found": {
+      "A": 2,
+      "B": 1,
+      "C": 2,
+      "D": 1,
+      "E": 2,
+      "F": 1
+    },
+    "prior_docs": [
+      {
+        "pub": "US10159592B2",
+        "title": "Spinal orthosis, kit and method for using the same",
+        "date": "2018-12-25",
+        "examiner": false,
+        "cited": false,
+        "grades": {
+          "A": 2,
+          "B": 1,
+          "C": 1,
+          "D": 1,
+          "E": 2,
+          "F": 1
+        }
+      },
+      {
+        "pub": "AU752813B2",
+        "title": "Custom fitted orthotic device",
+        "date": "2002-10-03",
+        "examiner": true,
+        "cited": true,
+        "grades": {
+          "A": 2,
+          "B": 1,
+          "C": 2,
+          "D": 0,
+          "E": 1,
+          "F": 1
+        }
+      },
+      {
+        "pub": "US20130289461A1",
+        "title": "Orthosis and orthotic methods for applying localized force to a wearer's back",
+        "date": "2013-10-31",
+        "examiner": true,
+        "cited": true,
+        "grades": {
+          "A": 1,
+          "B": 1,
+          "C": 2,
+          "D": 0,
+          "E": 2,
+          "F": 1
+        }
+      }
+    ],
+    "status": "Active",
+    "family": [
+      "US",
+      "WO"
+    ],
+    "url": "https://patents.google.com/patent/US12788608B2/en",
+    "summary": "US12788608B2(Aspen Medical Products, LLC, 2026-11-10 등록, 등록 유지)는 양쪽 끈을 당겨 조이는 보조기에 관한 특허다. 조임부에는 벨트 쪽 풀리 베이스 한 쌍과 스트랩 쪽 풀리 베이스 한 쌍이 있고, 양쪽에서 코드가 둘을 잇는다. 스트랩 쪽 풀리 베이스끼리는 탄성 스트랩으로 이어지며, 조임부 바깥으로 뻗은 벨트 암의 끝과 조임부 사이에 조임 스트랩이 결합된다.",
+    "reviewed": "2027-01-02"
+  },
+  {
+    "id": "2026-12-30-rehab",
+    "stream": "REHAB",
+    "patent": "US12814003B2",
+    "title": "Humeral fracture brace assembly and associated methods",
+    "applicant": "Keith Kleis",
+    "published": "2026-12-01",
+    "priority": "2023-09-13",
+    "elements": [
+      {
+        "key": "A",
+        "label": "위팔 커프",
+        "role": "위팔을 감싸 골절 고정"
+      },
+      {
+        "key": "B",
+        "label": "커프 고정 스트랩",
+        "role": "커프에 부착"
+      },
+      {
+        "key": "C",
+        "label": "스트랩 고리",
+        "role": "스트랩을 통과시켜 조임"
+      },
+      {
+        "key": "D",
+        "label": "탈부착 볼스터",
+        "role": "커프에 붙였다 뗌"
+      },
+      {
+        "key": "E",
+        "label": "볼스터 위치 선택",
+        "role": "위·아래·정점 위치"
+      }
+    ],
+    "cited_total": 13,
+    "found": {
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "D": 2,
+      "E": 2
+    },
+    "prior_docs": [
+      {
+        "pub": "US5171310A",
+        "title": "Method and apparatus for treating fractures of long bones",
+        "date": "1992-12-15",
+        "examiner": true,
+        "cited": true,
+        "grades": {
+          "A": 2,
+          "B": 2,
+          "C": 0,
+          "D": 2,
+          "E": 2
+        }
+      },
+      {
+        "pub": "US5286249A",
+        "title": "Brace for fixation of bone fractures",
+        "date": "1994-02-15",
+        "examiner": true,
+        "cited": true,
+        "grades": {
+          "A": 2,
+          "B": 2,
+          "C": 2,
+          "D": 0,
+          "E": 0
+        }
+      }
+    ],
+    "status": "Active",
+    "family": [
+      "US"
+    ],
+    "url": "https://patents.google.com/patent/US12814003B2/en",
+    "summary": "US12814003B2(Keith Kleis, 2026-12-01 등록, 등록 유지)는 위팔뼈 골절 부위를 고정하는 보조기에 관한 특허다. 위팔을 감싸는 커프에 스트랩과 스트랩 고리가 달려 있어, 스트랩을 고리에 통과시켜 커프를 조인다. 커프에 붙였다 뗄 수 있는 받침 패드를 위쪽, 아래쪽, 정점 위치 가운데 한 곳 이상에 둘 수 있다.",
+    "reviewed": "2027-01-02"
+  },
+  {
     "id": "2026-12-29-kinetics",
     "stream": "KINETICS",
     "patent": "KR102975969B1",
