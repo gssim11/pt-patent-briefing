@@ -1,5 +1,296 @@
 [
   {
+    "id": "2027-01-02-kinetics",
+    "stream": "KINETICS",
+    "patent": "US12843454B1",
+    "title": "Multi-level weight adjustable dumbbels",
+    "applicant": "Zhejiang Zuojian Industry and Trade Co., Ltd.",
+    "published": "2026-12-29",
+    "priority": "2026-01-22",
+    "elements": [
+      {
+        "key": "A",
+        "label": "받침대와 중량판",
+        "role": "중량판 거치"
+      },
+      {
+        "key": "B",
+        "label": "중량판 삽입홈·걸림홈",
+        "role": "잠금축이 걸림"
+      },
+      {
+        "key": "C",
+        "label": "위치결정 시트",
+        "role": "축에 고정된 내부 공간"
+      },
+      {
+        "key": "D",
+        "label": "길이가 다른 연동판",
+        "role": "계단식 배열"
+      },
+      {
+        "key": "E",
+        "label": "연동블록·잠금축·복귀부재",
+        "role": "경사면으로 잠금축 출몰"
+      },
+      {
+        "key": "F",
+        "label": "손잡이 연동 원판",
+        "role": "돌리면 함께 회전"
+      },
+      {
+        "key": "G",
+        "label": "동심 환형 캠",
+        "role": "홈과 밀어내는 면이 교대"
+      },
+      {
+        "key": "H",
+        "label": "단계 멈춤 구조",
+        "role": "구슬과 오목부"
+      }
+    ],
+    "cited_total": 12,
+    "found": {
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "D": 1,
+      "E": 1,
+      "F": 2,
+      "G": 1,
+      "H": 2
+    },
+    "prior_docs": [
+      {
+        "pub": "CN107050748B",
+        "title": "An adjustable dumbbell",
+        "date": "2022-04-22",
+        "examiner": false,
+        "cited": false,
+        "grades": {
+          "A": 1,
+          "B": 2,
+          "C": 2,
+          "D": 1,
+          "E": 1,
+          "F": 2,
+          "G": 1,
+          "H": 2
+        }
+      },
+      {
+        "pub": "US20230264066A1",
+        "title": "Adjustable dumbbell",
+        "date": "2023-08-24",
+        "examiner": true,
+        "cited": true,
+        "grades": {
+          "A": 2,
+          "B": 2,
+          "C": 1,
+          "D": 0,
+          "E": 1,
+          "F": 2,
+          "G": 1,
+          "H": 2
+        }
+      }
+    ],
+    "status": "미상",
+    "family": [
+      "US"
+    ],
+    "url": "https://patents.google.com/patent/US12843454B1/en",
+    "summary": "US12843454B1(Zhejiang Zuojian Industry and Trade Co., Ltd., 2026-12-29 등록, 수집 자료에 권리 상태 표시 없음)은 손잡이를 돌려 무게를 바꾸는 덤벨에 관한 특허다. 손잡이 양 끝의 원판에는 홈과 밀어내는 면이 번갈아 놓인 고리 모양 구조가 여러 겹 있어, 길이가 서로 다른 연동판을 축 방향으로 밀고 당긴다. 연동판이 안쪽으로 움직이면 걸림축이 나와 중량판의 홈에 걸리고, 바깥쪽으로 움직이면 복귀 부재가 걸림축을 되돌려 중량판을 놓는다.",
+    "reviewed": "2027-01-02"
+  },
+  {
+    "id": "2027-01-02-rehab",
+    "stream": "REHAB",
+    "patent": "KR103068791B1",
+    "title": "어깨에 다축 회전 운동을 제공하는 어깨 재활 운동 장치",
+    "applicant": "주식회사 피지오로보틱스",
+    "published": "2026-12-28",
+    "priority": "2025-09-05",
+    "elements": [
+      {
+        "key": "A",
+        "label": "몸통 고정 의자부",
+        "role": "몸통 고정"
+      },
+      {
+        "key": "B",
+        "label": "가동부와 제어부",
+        "role": "어깨 다축 회전 제어"
+      },
+      {
+        "key": "C",
+        "label": "제1 슬라이딩 판",
+        "role": "슬라이딩 홈이 있는 판"
+      },
+      {
+        "key": "D",
+        "label": "레일부",
+        "role": "홈을 따라 이동"
+      },
+      {
+        "key": "E",
+        "label": "제2 슬라이딩 판",
+        "role": "레일과 함께 펼쳐짐"
+      },
+      {
+        "key": "F",
+        "label": "이동부",
+        "role": "레일 위를 이동"
+      },
+      {
+        "key": "G",
+        "label": "위팔·아래팔 고정부",
+        "role": "팔을 붙잡음"
+      }
+    ],
+    "cited_total": 2,
+    "found": {
+      "A": 1,
+      "B": 2,
+      "C": 1,
+      "D": 1,
+      "E": 0,
+      "F": 2,
+      "G": 2
+    },
+    "prior_docs": [
+      {
+        "pub": "CN106420257B",
+        "title": "Based on the upper limb of series elastic driver rehabilitation exoskeleton robot",
+        "date": "2018-11-09",
+        "examiner": false,
+        "cited": false,
+        "grades": {
+          "A": 0,
+          "B": 2,
+          "C": 1,
+          "D": 1,
+          "E": 0,
+          "F": 2,
+          "G": 2
+        }
+      },
+      {
+        "pub": "US20230165744A1",
+        "title": "Anatomical shuolder range of motion device",
+        "date": "2023-06-01",
+        "examiner": true,
+        "cited": true,
+        "grades": {
+          "A": 1,
+          "B": 2,
+          "C": 0,
+          "D": 1,
+          "E": 0,
+          "F": 1,
+          "G": 1
+        }
+      }
+    ],
+    "status": "Active",
+    "family": [
+      "KR"
+    ],
+    "url": "https://patents.google.com/patent/KR103068791B1/ko",
+    "summary": "KR103068791B1(주식회사 피지오로보틱스, 2026-12-28 공고, 등록 유지)은 어깨를 여러 축으로 돌려 주는 재활 운동 장치에 관한 특허다. 몸통을 고정하는 의자 옆에 가동부가 있고, 위팔과 아래팔을 고정한 이동부가 레일 위를 움직인다. 이동부가 레일 끝에 이르면 레일이 다시 첫째 판의 홈을 따라 미끄러지며, 둘째 판이 첫째 판과 겹치지 않는 곳까지 펼쳐진다.",
+    "reviewed": "2027-01-02"
+  },
+  {
+    "id": "2027-01-02-mobility",
+    "stream": "MOBILITY",
+    "patent": "KR103068795B1",
+    "title": "상체-골반 연동 장력 웨어 시스템",
+    "applicant": "주식회사 슬리밍고그룹",
+    "published": "2026-12-29",
+    "priority": "2026-09-28",
+    "elements": [
+      {
+        "key": "A",
+        "label": "상체·골반 일체 의류",
+        "role": "몸통을 감싸는 본체"
+      },
+      {
+        "key": "B",
+        "label": "제1 장력 라인",
+        "role": "견갑골에서 장골능까지"
+      },
+      {
+        "key": "C",
+        "label": "제2 장력 라인",
+        "role": "치골·좌골에서 반대쪽 견갑골까지"
+      },
+      {
+        "key": "D",
+        "label": "두 라인의 교차",
+        "role": "체간 연결부에서 엇갈림"
+      },
+      {
+        "key": "E",
+        "label": "장력 전이부",
+        "role": "장력 방향 전환·전달"
+      },
+      {
+        "key": "F",
+        "label": "복압 유도 밴드",
+        "role": "전달 장력으로 복부 압박"
+      }
+    ],
+    "cited_total": 2,
+    "found": {
+      "A": 2,
+      "B": 1,
+      "C": 1,
+      "D": 2,
+      "E": 1,
+      "F": 2
+    },
+    "prior_docs": [
+      {
+        "pub": "CA3105645A1",
+        "title": "Back support belt",
+        "date": "2020-01-16",
+        "examiner": false,
+        "cited": false,
+        "grades": {
+          "A": 1,
+          "B": 1,
+          "C": 0,
+          "D": 2,
+          "E": 1,
+          "F": 2
+        }
+      },
+      {
+        "pub": "CN118948511A",
+        "title": "Growth-adjustable body posture orthopedic garment",
+        "date": "2024-11-15",
+        "examiner": false,
+        "cited": false,
+        "grades": {
+          "A": 2,
+          "B": 1,
+          "C": 1,
+          "D": 2,
+          "E": 0,
+          "F": 1
+        }
+      }
+    ],
+    "status": "미상",
+    "family": [
+      "KR"
+    ],
+    "url": "https://patents.google.com/patent/KR103068795B1/ko",
+    "summary": "KR103068795B1(주식회사 슬리밍고그룹, 2026-12-29 공고, 수집 자료에 권리 상태 표시 없음)은 상체와 골반을 장력 라인으로 이은 의류에 관한 특허다. 첫째 라인은 견갑골 부위에서 장골능 부위로, 둘째 라인은 치골 또는 좌골 부위에서 반대쪽 견갑골 하단 부위로 이어지며 몸통 연결부에서 교차한다. 교차하는 곳의 장력 전이부가 첫째 라인의 장력 방향을 바꿔 둘째 라인과 배를 둘러 조이는 밴드로 전달한다.",
+    "reviewed": "2027-01-02"
+  },
+  {
     "id": "2027-01-01-adl_assist",
     "stream": "ADL_ASSIST",
     "patent": "KR103069211B1",
